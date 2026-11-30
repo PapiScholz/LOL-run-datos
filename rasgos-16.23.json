@@ -2,7 +2,7 @@
  "campeones": {
   "1": {
    "alias": "Annie",
-   "basicos": 0.11,
+   "basicos": 0.14,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -45,7 +45,7 @@
   },
   "10": {
    "alias": "Kayle",
-   "basicos": 0.81,
+   "basicos": 0.74,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -84,7 +84,7 @@
   },
   "101": {
    "alias": "Xerath",
-   "basicos": 0.07,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -123,7 +123,7 @@
   },
   "102": {
    "alias": "Shyvana",
-   "basicos": 0.52,
+   "basicos": 0.49,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -178,7 +178,7 @@
   },
   "103": {
    "alias": "Ahri",
-   "basicos": 0.11,
+   "basicos": 0.14,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -217,7 +217,7 @@
   },
   "104": {
    "alias": "Graves",
-   "basicos": 0.71,
+   "basicos": 0.61,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -252,7 +252,7 @@
   },
   "105": {
    "alias": "Fizz",
-   "basicos": 0.26,
+   "basicos": 0.32,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -294,7 +294,7 @@
   },
   "106": {
    "alias": "Volibear",
-   "basicos": 0.52,
+   "basicos": 0.49,
    "control": {
     "inmoviliza": 1,
     "otros": 1,
@@ -336,7 +336,7 @@
   },
   "107": {
    "alias": "Rengar",
-   "basicos": 0.6,
+   "basicos": 0.51,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -384,7 +384,7 @@
   },
   "11": {
    "alias": "MasterYi",
-   "basicos": 0.79,
+   "basicos": 0.72,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -422,7 +422,7 @@
   },
   "110": {
    "alias": "Varus",
-   "basicos": 0.68,
+   "basicos": 0.57,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -466,7 +466,7 @@
   },
   "111": {
    "alias": "Nautilus",
-   "basicos": 0.07,
+   "basicos": 0.09,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -501,7 +501,7 @@
   },
   "112": {
    "alias": "Viktor",
-   "basicos": 0.12,
+   "basicos": 0.15,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -543,7 +543,7 @@
   },
   "113": {
    "alias": "Sejuani",
-   "basicos": 0.13,
+   "basicos": 0.16,
    "control": {
     "inmoviliza": 4,
     "otros": 0,
@@ -583,7 +583,7 @@
   },
   "114": {
    "alias": "Fiora",
-   "basicos": 0.87,
+   "basicos": 0.83,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -632,7 +632,7 @@
   },
   "115": {
    "alias": "Ziggs",
-   "basicos": 0.1,
+   "basicos": 0.13,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -667,7 +667,7 @@
   },
   "117": {
    "alias": "Lulu",
-   "basicos": 0.12,
+   "basicos": 0.15,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -708,7 +708,7 @@
   },
   "119": {
    "alias": "Draven",
-   "basicos": 0.83,
+   "basicos": 0.78,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -748,7 +748,7 @@
   },
   "12": {
    "alias": "Alistar",
-   "basicos": 0.07,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -783,7 +783,7 @@
   },
   "120": {
    "alias": "Hecarim",
-   "basicos": 0.42,
+   "basicos": 0.46,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -823,7 +823,7 @@
   },
   "121": {
    "alias": "Khazix",
-   "basicos": 0.27,
+   "basicos": 0.34,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -868,7 +868,7 @@
   },
   "122": {
    "alias": "Darius",
-   "basicos": 0.35,
+   "basicos": 0.43,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -911,7 +911,7 @@
   },
   "126": {
    "alias": "Jayce",
-   "basicos": 0.84,
+   "basicos": 0.79,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -951,7 +951,7 @@
   },
   "127": {
    "alias": "Lissandra",
-   "basicos": 0.06,
+   "basicos": 0.07,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -988,7 +988,7 @@
   },
   "13": {
    "alias": "Ryze",
-   "basicos": 0.11,
+   "basicos": 0.14,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1034,7 +1034,7 @@
   },
   "131": {
    "alias": "Diana",
-   "basicos": 0.24,
+   "basicos": 0.3,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1073,7 +1073,7 @@
   },
   "133": {
    "alias": "Quinn",
-   "basicos": 0.75,
+   "basicos": 0.66,
    "control": {
     "inmoviliza": 1,
     "otros": 1,
@@ -1121,7 +1121,7 @@
   },
   "134": {
    "alias": "Syndra",
-   "basicos": 0.06,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1173,7 +1173,7 @@
   },
   "136": {
    "alias": "AurelionSol",
-   "basicos": 0.1,
+   "basicos": 0.12,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1213,7 +1213,7 @@
   },
   "14": {
    "alias": "Sion",
-   "basicos": 0.34,
+   "basicos": 0.43,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -1259,7 +1259,7 @@
   },
   "141": {
    "alias": "Kayn",
-   "basicos": 0.34,
+   "basicos": 0.42,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1307,7 +1307,7 @@
   },
   "142": {
    "alias": "Zoe",
-   "basicos": 0.21,
+   "basicos": 0.26,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1346,7 +1346,7 @@
   },
   "143": {
    "alias": "Zyra",
-   "basicos": 0.12,
+   "basicos": 0.14,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1387,7 +1387,7 @@
   },
   "145": {
    "alias": "Kaisa",
-   "basicos": 0.84,
+   "basicos": 0.78,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -1429,7 +1429,7 @@
   },
   "147": {
    "alias": "Seraphine",
-   "basicos": 0.05,
+   "basicos": 0.07,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1468,7 +1468,7 @@
   },
   "15": {
    "alias": "Sivir",
-   "basicos": 0.93,
+   "basicos": 0.9,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -1502,7 +1502,7 @@
   },
   "150": {
    "alias": "Gnar",
-   "basicos": 0.65,
+   "basicos": 0.53,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1545,7 +1545,7 @@
   },
   "154": {
    "alias": "Zac",
-   "basicos": 0.22,
+   "basicos": 0.27,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -1590,7 +1590,7 @@
   },
   "157": {
    "alias": "Yasuo",
-   "basicos": 0.78,
+   "basicos": 0.7,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1627,7 +1627,7 @@
   },
   "16": {
    "alias": "Soraka",
-   "basicos": 0.05,
+   "basicos": 0.06,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1666,7 +1666,7 @@
   },
   "161": {
    "alias": "Velkoz",
-   "basicos": 0.04,
+   "basicos": 0.05,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1710,7 +1710,7 @@
   },
   "163": {
    "alias": "Taliyah",
-   "basicos": 0.06,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -1745,7 +1745,7 @@
   },
   "164": {
    "alias": "Camille",
-   "basicos": 0.81,
+   "basicos": 0.75,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1789,7 +1789,7 @@
   },
   "166": {
    "alias": "Akshan",
-   "basicos": 0.85,
+   "basicos": 0.8,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -1826,7 +1826,7 @@
   },
   "17": {
    "alias": "Teemo",
-   "basicos": 0.49,
+   "basicos": 0.48,
    "control": {
     "inmoviliza": 0,
     "otros": 1,
@@ -1865,7 +1865,7 @@
   },
   "18": {
    "alias": "Tristana",
-   "basicos": 0.89,
+   "basicos": 0.85,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -1904,7 +1904,7 @@
   },
   "19": {
    "alias": "Warwick",
-   "basicos": 0.79,
+   "basicos": 0.71,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -1946,7 +1946,7 @@
   },
   "2": {
    "alias": "Olaf",
-   "basicos": 0.68,
+   "basicos": 0.57,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -1990,7 +1990,7 @@
   },
   "20": {
    "alias": "Nunu",
-   "basicos": 0.09,
+   "basicos": 0.12,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -2034,7 +2034,7 @@
   },
   "200": {
    "alias": "Belveth",
-   "basicos": 0.83,
+   "basicos": 0.76,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2081,7 +2081,7 @@
   },
   "201": {
    "alias": "Braum",
-   "basicos": 0.22,
+   "basicos": 0.27,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2121,7 +2121,7 @@
   },
   "202": {
    "alias": "Jhin",
-   "basicos": 0.66,
+   "basicos": 0.55,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2161,7 +2161,7 @@
   },
   "203": {
    "alias": "Kindred",
-   "basicos": 0.92,
+   "basicos": 0.89,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -2202,7 +2202,7 @@
   },
   "21": {
    "alias": "MissFortune",
-   "basicos": 0.85,
+   "basicos": 0.8,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -2241,7 +2241,7 @@
   },
   "22": {
    "alias": "Ashe",
-   "basicos": 0.83,
+   "basicos": 0.78,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2279,7 +2279,7 @@
   },
   "221": {
    "alias": "Zeri",
-   "basicos": 0.92,
+   "basicos": 0.89,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -2319,7 +2319,7 @@
   },
   "222": {
    "alias": "Jinx",
-   "basicos": 0.86,
+   "basicos": 0.81,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2356,7 +2356,7 @@
   },
   "223": {
    "alias": "TahmKench",
-   "basicos": 0.21,
+   "basicos": 0.27,
    "control": {
     "inmoviliza": 2,
     "otros": 1,
@@ -2408,7 +2408,7 @@
   },
   "23": {
    "alias": "Tryndamere",
-   "basicos": 0.85,
+   "basicos": 0.79,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -2446,7 +2446,7 @@
   },
   "233": {
    "alias": "Briar",
-   "basicos": 0.76,
+   "basicos": 0.67,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -2500,7 +2500,7 @@
   },
   "234": {
    "alias": "Viego",
-   "basicos": 0.84,
+   "basicos": 0.78,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -2544,7 +2544,7 @@
   },
   "235": {
    "alias": "Senna",
-   "basicos": 0.85,
+   "basicos": 0.8,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2583,7 +2583,7 @@
   },
   "236": {
    "alias": "Lucian",
-   "basicos": 0.81,
+   "basicos": 0.75,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -2623,7 +2623,7 @@
   },
   "238": {
    "alias": "Zed",
-   "basicos": 0.27,
+   "basicos": 0.33,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -2666,7 +2666,7 @@
   },
   "24": {
    "alias": "Jax",
-   "basicos": 0.83,
+   "basicos": 0.77,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2751,7 +2751,7 @@
   },
   "245": {
    "alias": "Ekko",
-   "basicos": 0.18,
+   "basicos": 0.23,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2791,7 +2791,7 @@
   },
   "246": {
    "alias": "Qiyana",
-   "basicos": 0.31,
+   "basicos": 0.38,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -2837,7 +2837,7 @@
   },
   "25": {
    "alias": "Morgana",
-   "basicos": 0.04,
+   "basicos": 0.06,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -2875,7 +2875,7 @@
   },
   "254": {
    "alias": "Vi",
-   "basicos": 0.49,
+   "basicos": 0.48,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -2918,7 +2918,7 @@
   },
   "26": {
    "alias": "Zilean",
-   "basicos": 0.06,
+   "basicos": 0.07,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -2950,7 +2950,7 @@
   },
   "266": {
    "alias": "Aatrox",
-   "basicos": 0.75,
+   "basicos": 0.66,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -2993,7 +2993,7 @@
   },
   "267": {
    "alias": "Nami",
-   "basicos": 0.06,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -3032,7 +3032,7 @@
   },
   "268": {
    "alias": "Azir",
-   "basicos": 0.36,
+   "basicos": 0.44,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3071,7 +3071,7 @@
   },
   "27": {
    "alias": "Singed",
-   "basicos": 0.09,
+   "basicos": 0.12,
    "control": {
     "inmoviliza": 1,
     "otros": 1,
@@ -3112,7 +3112,7 @@
   },
   "28": {
    "alias": "Evelynn",
-   "basicos": 0.08,
+   "basicos": 0.1,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3153,7 +3153,7 @@
   },
   "29": {
    "alias": "Twitch",
-   "basicos": 0.92,
+   "basicos": 0.89,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -3196,7 +3196,7 @@
   },
   "3": {
    "alias": "Galio",
-   "basicos": 0.06,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -3239,7 +3239,7 @@
   },
   "30": {
    "alias": "Karthus",
-   "basicos": 0.11,
+   "basicos": 0.13,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -3275,7 +3275,7 @@
   },
   "31": {
    "alias": "Chogath",
-   "basicos": 0.12,
+   "basicos": 0.15,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3310,7 +3310,7 @@
   },
   "32": {
    "alias": "Amumu",
-   "basicos": 0.09,
+   "basicos": 0.12,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -3350,7 +3350,7 @@
   },
   "33": {
    "alias": "Rammus",
-   "basicos": 0.28,
+   "basicos": 0.35,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -3394,7 +3394,7 @@
   },
   "34": {
    "alias": "Anivia",
-   "basicos": 0.07,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3432,7 +3432,7 @@
   },
   "35": {
    "alias": "Shaco",
-   "basicos": 0.63,
+   "basicos": 0.52,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -3475,7 +3475,7 @@
   },
   "350": {
    "alias": "Yuumi",
-   "basicos": 0.14,
+   "basicos": 0.18,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3532,7 +3532,7 @@
   },
   "36": {
    "alias": "DrMundo",
-   "basicos": 0.36,
+   "basicos": 0.44,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -3576,7 +3576,7 @@
   },
   "360": {
    "alias": "Samira",
-   "basicos": 0.93,
+   "basicos": 0.91,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3615,7 +3615,7 @@
   },
   "37": {
    "alias": "Sona",
-   "basicos": 0.08,
+   "basicos": 0.1,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3660,7 +3660,7 @@
   },
   "38": {
    "alias": "Kassadin",
-   "basicos": 0.15,
+   "basicos": 0.19,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -3702,7 +3702,7 @@
   },
   "39": {
    "alias": "Irelia",
-   "basicos": 0.45,
+   "basicos": 0.47,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3745,7 +3745,7 @@
   },
   "4": {
    "alias": "TwistedFate",
-   "basicos": 0.42,
+   "basicos": 0.46,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -3785,7 +3785,7 @@
   },
   "40": {
    "alias": "Janna",
-   "basicos": 0.09,
+   "basicos": 0.11,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -3866,7 +3866,7 @@
   },
   "412": {
    "alias": "Thresh",
-   "basicos": 0.24,
+   "basicos": 0.3,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -3907,7 +3907,7 @@
   },
   "42": {
    "alias": "Corki",
-   "basicos": 0.8,
+   "basicos": 0.73,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -3944,7 +3944,7 @@
   },
   "420": {
    "alias": "Illaoi",
-   "basicos": 0.34,
+   "basicos": 0.42,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -3985,7 +3985,7 @@
   },
   "421": {
    "alias": "RekSai",
-   "basicos": 0.62,
+   "basicos": 0.52,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4022,7 +4022,7 @@
   },
   "427": {
    "alias": "Ivern",
-   "basicos": 0.2,
+   "basicos": 0.24,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4069,7 +4069,7 @@
   },
   "429": {
    "alias": "Kalista",
-   "basicos": 0.9,
+   "basicos": 0.86,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4112,7 +4112,7 @@
   },
   "43": {
    "alias": "Karma",
-   "basicos": 0.03,
+   "basicos": 0.04,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4153,7 +4153,7 @@
   },
   "432": {
    "alias": "Bard",
-   "basicos": 0.08,
+   "basicos": 0.1,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4186,7 +4186,7 @@
   },
   "44": {
    "alias": "Taric",
-   "basicos": 0.22,
+   "basicos": 0.28,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4223,7 +4223,7 @@
   },
   "45": {
    "alias": "Veigar",
-   "basicos": 0.1,
+   "basicos": 0.13,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4258,7 +4258,7 @@
   },
   "48": {
    "alias": "Trundle",
-   "basicos": 0.56,
+   "basicos": 0.5,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4293,7 +4293,7 @@
   },
   "497": {
    "alias": "Rakan",
-   "basicos": 0.06,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4331,7 +4331,7 @@
   },
   "498": {
    "alias": "Xayah",
-   "basicos": 0.86,
+   "basicos": 0.81,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4369,7 +4369,7 @@
   },
   "5": {
    "alias": "XinZhao",
-   "basicos": 0.68,
+   "basicos": 0.57,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4416,7 +4416,7 @@
   },
   "50": {
    "alias": "Swain",
-   "basicos": 0.04,
+   "basicos": 0.05,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4458,7 +4458,7 @@
   },
   "51": {
    "alias": "Caitlyn",
-   "basicos": 0.88,
+   "basicos": 0.84,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4499,7 +4499,7 @@
   },
   "516": {
    "alias": "Ornn",
-   "basicos": 0.24,
+   "basicos": 0.3,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -4542,7 +4542,7 @@
   },
   "517": {
    "alias": "Sylas",
-   "basicos": 0.15,
+   "basicos": 0.19,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4578,7 +4578,7 @@
   },
   "518": {
    "alias": "Neeko",
-   "basicos": 0.07,
+   "basicos": 0.09,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4621,7 +4621,7 @@
   },
   "523": {
    "alias": "Aphelios",
-   "basicos": 0.83,
+   "basicos": 0.77,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4650,7 +4650,7 @@
   },
   "526": {
    "alias": "Rell",
-   "basicos": 0.12,
+   "basicos": 0.15,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -4696,7 +4696,7 @@
   },
   "53": {
    "alias": "Blitzcrank",
-   "basicos": 0.23,
+   "basicos": 0.29,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4736,7 +4736,7 @@
   },
   "54": {
    "alias": "Malphite",
-   "basicos": 0.13,
+   "basicos": 0.16,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4776,7 +4776,7 @@
   },
   "55": {
    "alias": "Katarina",
-   "basicos": 0.1,
+   "basicos": 0.13,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -4816,7 +4816,7 @@
   },
   "555": {
    "alias": "Pyke",
-   "basicos": 0.17,
+   "basicos": 0.21,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -4857,7 +4857,7 @@
   },
   "56": {
    "alias": "Nocturne",
-   "basicos": 0.66,
+   "basicos": 0.55,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4901,7 +4901,7 @@
   },
   "57": {
    "alias": "Maokai",
-   "basicos": 0.02,
+   "basicos": 0.03,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -4939,7 +4939,7 @@
   },
   "58": {
    "alias": "Renekton",
-   "basicos": 0.4,
+   "basicos": 0.45,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -4983,7 +4983,7 @@
   },
   "59": {
    "alias": "JarvanIV",
-   "basicos": 0.58,
+   "basicos": 0.51,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5025,7 +5025,7 @@
   },
   "6": {
    "alias": "Urgot",
-   "basicos": 0.77,
+   "basicos": 0.69,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -5068,7 +5068,7 @@
   },
   "60": {
    "alias": "Elise",
-   "basicos": 0.09,
+   "basicos": 0.12,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5104,7 +5104,7 @@
   },
   "61": {
    "alias": "Orianna",
-   "basicos": 0.09,
+   "basicos": 0.11,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5150,7 +5150,7 @@
   },
   "62": {
    "alias": "MonkeyKing",
-   "basicos": 0.66,
+   "basicos": 0.54,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5193,7 +5193,7 @@
   },
   "63": {
    "alias": "Brand",
-   "basicos": 0.03,
+   "basicos": 0.04,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5234,7 +5234,7 @@
   },
   "64": {
    "alias": "LeeSin",
-   "basicos": 0.41,
+   "basicos": 0.45,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5275,7 +5275,7 @@
   },
   "67": {
    "alias": "Vayne",
-   "basicos": 0.86,
+   "basicos": 0.81,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5314,7 +5314,7 @@
   },
   "68": {
    "alias": "Rumble",
-   "basicos": 0.18,
+   "basicos": 0.22,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -5358,7 +5358,7 @@
   },
   "69": {
    "alias": "Cassiopeia",
-   "basicos": 0.09,
+   "basicos": 0.12,
    "control": {
     "inmoviliza": 1,
     "otros": 1,
@@ -5398,7 +5398,7 @@
   },
   "7": {
    "alias": "Leblanc",
-   "basicos": 0.07,
+   "basicos": 0.09,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -5439,7 +5439,7 @@
   },
   "711": {
    "alias": "Vex",
-   "basicos": 0.06,
+   "basicos": 0.08,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5524,7 +5524,7 @@
   },
   "74": {
    "alias": "Heimerdinger",
-   "basicos": 0.11,
+   "basicos": 0.14,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -5566,7 +5566,7 @@
   },
   "75": {
    "alias": "Nasus",
-   "basicos": 0.52,
+   "basicos": 0.49,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -5604,7 +5604,7 @@
   },
   "76": {
    "alias": "Nidalee",
-   "basicos": 0.17,
+   "basicos": 0.21,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -5644,7 +5644,7 @@
   },
   "77": {
    "alias": "Udyr",
-   "basicos": 0.73,
+   "basicos": 0.64,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5693,7 +5693,7 @@
   },
   "777": {
    "alias": "Yone",
-   "basicos": 0.82,
+   "basicos": 0.76,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -5733,7 +5733,7 @@
   },
   "78": {
    "alias": "Poppy",
-   "basicos": 0.3,
+   "basicos": 0.37,
    "control": {
     "inmoviliza": 2,
     "otros": 1,
@@ -5778,7 +5778,7 @@
   },
   "79": {
    "alias": "Gragas",
-   "basicos": 0.16,
+   "basicos": 0.2,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -5815,7 +5815,7 @@
   },
   "799": {
    "alias": "Ambessa",
-   "basicos": 0.73,
+   "basicos": 0.64,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5858,7 +5858,7 @@
   },
   "8": {
    "alias": "Vladimir",
-   "basicos": 0.15,
+   "basicos": 0.18,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -5902,7 +5902,7 @@
   },
   "80": {
    "alias": "Pantheon",
-   "basicos": 0.34,
+   "basicos": 0.42,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5946,7 +5946,7 @@
   },
   "800": {
    "alias": "Mel",
-   "basicos": 0.07,
+   "basicos": 0.09,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -5990,7 +5990,7 @@
   },
   "804": {
    "alias": "Yunara",
-   "basicos": 0.88,
+   "basicos": 0.84,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6033,7 +6033,7 @@
   },
   "805": {
    "alias": "Locke",
-   "basicos": 0.2,
+   "basicos": 0.25,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6077,7 +6077,7 @@
   },
   "81": {
    "alias": "Ezreal",
-   "basicos": 0.69,
+   "basicos": 0.58,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6110,7 +6110,7 @@
   },
   "82": {
    "alias": "Mordekaiser",
-   "basicos": 0.22,
+   "basicos": 0.27,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6150,7 +6150,7 @@
   },
   "83": {
    "alias": "Yorick",
-   "basicos": 0.61,
+   "basicos": 0.52,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6195,7 +6195,7 @@
   },
   "84": {
    "alias": "Akali",
-   "basicos": 0.25,
+   "basicos": 0.32,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6232,7 +6232,7 @@
   },
   "85": {
    "alias": "Kennen",
-   "basicos": 0.24,
+   "basicos": 0.3,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6274,7 +6274,7 @@
   },
   "86": {
    "alias": "Garen",
-   "basicos": 0.34,
+   "basicos": 0.43,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6318,7 +6318,7 @@
   },
   "875": {
    "alias": "Sett",
-   "basicos": 0.4,
+   "basicos": 0.45,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -6359,7 +6359,7 @@
   },
   "876": {
    "alias": "Lillia",
-   "basicos": 0.18,
+   "basicos": 0.22,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6399,7 +6399,7 @@
   },
   "887": {
    "alias": "Gwen",
-   "basicos": 0.69,
+   "basicos": 0.58,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6447,7 +6447,7 @@
   },
   "888": {
    "alias": "Renata",
-   "basicos": 0.16,
+   "basicos": 0.2,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -6489,7 +6489,7 @@
   },
   "89": {
    "alias": "Leona",
-   "basicos": 0.18,
+   "basicos": 0.23,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -6526,7 +6526,7 @@
   },
   "893": {
    "alias": "Aurora",
-   "basicos": 0.14,
+   "basicos": 0.17,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6568,7 +6568,7 @@
   },
   "895": {
    "alias": "Nilah",
-   "basicos": 0.79,
+   "basicos": 0.71,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6611,7 +6611,7 @@
   },
   "897": {
    "alias": "KSante",
-   "basicos": 0.51,
+   "basicos": 0.48,
    "control": {
     "inmoviliza": 3,
     "otros": 0,
@@ -6661,7 +6661,7 @@
   },
   "9": {
    "alias": "FiddleSticks",
-   "basicos": 0.05,
+   "basicos": 0.06,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6700,7 +6700,7 @@
   },
   "90": {
    "alias": "Malzahar",
-   "basicos": 0.11,
+   "basicos": 0.13,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6740,7 +6740,7 @@
   },
   "901": {
    "alias": "Smolder",
-   "basicos": 0.79,
+   "basicos": 0.71,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6788,7 +6788,7 @@
   },
   "902": {
    "alias": "Milio",
-   "basicos": 0.09,
+   "basicos": 0.11,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -6828,7 +6828,7 @@
   },
   "904": {
    "alias": "Zaahen",
-   "basicos": 0.41,
+   "basicos": 0.45,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -6871,7 +6871,7 @@
   },
   "91": {
    "alias": "Talon",
-   "basicos": 0.34,
+   "basicos": 0.43,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -6907,7 +6907,7 @@
   },
   "910": {
    "alias": "Hwei",
-   "basicos": 0.08,
+   "basicos": 0.09,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -6953,7 +6953,7 @@
   },
   "92": {
    "alias": "Riven",
-   "basicos": 0.58,
+   "basicos": 0.51,
    "control": {
     "inmoviliza": 2,
     "otros": 0,
@@ -6990,7 +6990,7 @@
   },
   "950": {
    "alias": "Naafiri",
-   "basicos": 0.61,
+   "basicos": 0.51,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -7035,7 +7035,7 @@
   },
   "96": {
    "alias": "KogMaw",
-   "basicos": 0.84,
+   "basicos": 0.79,
    "control": {
     "inmoviliza": 0,
     "otros": 0,
@@ -7077,7 +7077,7 @@
   },
   "98": {
    "alias": "Shen",
-   "basicos": 0.34,
+   "basicos": 0.42,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
@@ -7120,7 +7120,7 @@
   },
   "99": {
    "alias": "Lux",
-   "basicos": 0.08,
+   "basicos": 0.1,
    "control": {
     "inmoviliza": 1,
     "otros": 0,
