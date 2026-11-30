@@ -1,0 +1,7158 @@
+{
+ "campeones": {
+  "1": {
+   "alias": "Annie",
+   "basicos": 0.11,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield",
+     "speed",
+     "spellName"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage",
+     "magicPen",
+     "recast",
+     "speed",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "10": {
+   "alias": "Kayle",
+   "basicos": 0.81,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "status"
+    ],
+    [
+     "healing",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleLevel",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "101": {
+   "alias": "Xerath",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "charge",
+     "magicDamage",
+     "release",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "102": {
+   "alias": "Shyvana",
+   "basicos": 0.52,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "OnHit",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "physicalDamage",
+     "recast",
+     "spellActive",
+     "spellPassive",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "attention",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "scaleHealth",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "103": {
+   "alias": "Ahri",
+   "basicos": 0.11,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "magicDamage",
+     "trueDamage"
+    ],
+    [
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "104": {
+   "alias": "Graves",
+   "basicos": 0.71,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "105": {
+   "alias": "Fizz",
+   "basicos": 0.26,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleMana",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "106": {
+   "alias": "Volibear",
+   "basicos": 0.52,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 1,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "107": {
+   "alias": "Rengar",
+   "basicos": 0.6,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "physicalDamage",
+     "scaleArmor",
+     "speed",
+     "spellActive",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "11": {
+   "alias": "MasterYi",
+   "basicos": 0.79,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "healing"
+    ],
+    [
+     "trueDamage"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "speed",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "110": {
+   "alias": "Varus",
+   "basicos": 0.68,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attention",
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "spellActive",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "111": {
+   "alias": "Nautilus",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "shield"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "112": {
+   "alias": "Viktor",
+   "basicos": 0.12,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "113": {
+   "alias": "Sejuani",
+   "basicos": 0.13,
+   "control": {
+    "inmoviliza": 4,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "114": {
+   "alias": "Fiora",
+   "basicos": 0.87,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "healing",
+     "keywordMajor",
+     "speed"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "attackSpeed",
+     "magicDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "speed",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "trueDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "115": {
+   "alias": "Ziggs",
+   "basicos": 0.1,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "117": {
+   "alias": "Lulu",
+   "basicos": 0.12,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "magicDamage",
+     "shield",
+     "spellName"
+    ],
+    [
+     "healing",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "119": {
+   "alias": "Draven",
+   "basicos": 0.83,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "speed"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "12": {
+   "alias": "Alistar",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "120": {
+   "alias": "Hecarim",
+   "basicos": 0.42,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "passive",
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "physicalDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "121": {
+   "alias": "Khazix",
+   "basicos": 0.27,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "healing",
+     "physicalDamage"
+    ],
+    [
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "evolve",
+     "keywordMajor",
+     "keywordStealth",
+     "li",
+     "recast",
+     "speed",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "122": {
+   "alias": "Darius",
+   "basicos": 0.35,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "rules",
+     "status"
+    ],
+    [
+     "br",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "recast",
+     "trueDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "126": {
+   "alias": "Jayce",
+   "basicos": 0.84,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "scaleMana"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "scaleArmor",
+     "scaleMR"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "127": {
+   "alias": "Lissandra",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "13": {
+   "alias": "Ryze",
+   "basicos": 0.11,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "mainText"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "speed",
+     "spellActive",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "spellActive",
+     "spellName",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "131": {
+   "alias": "Diana",
+   "basicos": 0.24,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "133": {
+   "alias": "Quinn",
+   "basicos": 0.75,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 1,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "keywordMajor"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "speed",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "recast",
+     "speed",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "134": {
+   "alias": "Syndra",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "evolve",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "evolve",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "status",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "evolve",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "danger",
+     "evolve",
+     "keywordMajor",
+     "magicDamage",
+     "spellName",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "136": {
+   "alias": "AurelionSol",
+   "basicos": 0.1,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "recast",
+     "spellName"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleHealth",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "14": {
+   "alias": "Sion",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 3,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "charge",
+     "physicalDamage",
+     "release",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "scaleHealth",
+     "shield",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "magicDamage",
+     "scaleArmor",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "141": {
+   "alias": "Kayn",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage",
+     "recast",
+     "spellName",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "142": {
+   "alias": "Zoe",
+   "basicos": 0.21,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleMR",
+     "status",
+     "trueDamage"
+    ],
+    []
+   ],
+   "recurso": "mana"
+  },
+  "143": {
+   "alias": "Zyra",
+   "basicos": 0.12,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "145": {
+   "alias": "Kaisa",
+   "basicos": 0.84,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "magicDamage",
+     "scaleAP"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "keywordMajor",
+     "shield"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "147": {
+   "alias": "Seraphine",
+   "basicos": 0.05,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "15": {
+   "alias": "Sivir",
+   "basicos": 0.93,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "healing"
+    ],
+    [
+     "br",
+     "speed"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "150": {
+   "alias": "Gnar",
+   "basicos": 0.65,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 3,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "attackSpeed",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "speed",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "154": {
+   "alias": "Zac",
+   "basicos": 0.22,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "i",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "charge",
+     "keywordMajor",
+     "magicDamage",
+     "release",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "157": {
+   "alias": "Yasuo",
+   "basicos": 0.78,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 3,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [],
+    [
+     "br",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "scaleArmor",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "16": {
+   "alias": "Soraka",
+   "basicos": 0.05,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 1
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "magicDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "healing"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "161": {
+   "alias": "Velkoz",
+   "basicos": 0.04,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "keywordName"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "scaleMana",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "spellName",
+     "status",
+     "trueDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "163": {
+   "alias": "Taliyah",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "164": {
+   "alias": "Camille",
+   "basicos": 0.81,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "rules",
+     "speed",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "166": {
+   "alias": "Akshan",
+   "basicos": 0.85,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "speed"
+    ],
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "spellActive"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "17": {
+   "alias": "Teemo",
+   "basicos": 0.49,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 1,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "speed",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "OnHit",
+     "magicDamage",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "18": {
+   "alias": "Tristana",
+   "basicos": 0.89,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attackSpeed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "19": {
+   "alias": "Warwick",
+   "basicos": 0.79,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "hold",
+     "magicDamage",
+     "tap"
+    ],
+    [
+     "br",
+     "speed",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "recast",
+     "status"
+    ],
+    [
+     "healing",
+     "magicDamage",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "2": {
+   "alias": "Olaf",
+   "basicos": 0.68,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "scaleArmor",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "shield"
+    ],
+    [
+     "br",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "scaleAD",
+     "scaleArmor",
+     "scaleMR",
+     "speed",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "20": {
+   "alias": "Nunu",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "shield",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "200": {
+   "alias": "Belveth",
+   "basicos": 0.83,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage",
+     "recast"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "healing",
+     "keywordMajor",
+     "rules",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status",
+     "trueDamage"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "201": {
+   "alias": "Braum",
+   "basicos": 0.22,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "br",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "202": {
+   "alias": "Jhin",
+   "basicos": 0.66,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "active",
+     "br",
+     "magicDamage",
+     "passive",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "203": {
+   "alias": "Kindred",
+   "basicos": 0.92,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage",
+     "spellName"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "21": {
+   "alias": "MissFortune",
+   "basicos": 0.85,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "active",
+     "attackSpeed",
+     "br",
+     "passive",
+     "speed",
+     "spellName"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "22": {
+   "alias": "Ashe",
+   "basicos": 0.83,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage",
+     "spellPassive"
+    ],
+    [
+     "physicalDamage"
+    ],
+    [
+     "br"
+    ],
+    [
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "221": {
+   "alias": "Zeri",
+   "basicos": 0.92,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "speed",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "222": {
+   "alias": "Jinx",
+   "basicos": 0.86,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "rules"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "223": {
+   "alias": "TahmKench",
+   "basicos": 0.21,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 1,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "spellName"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleMana",
+     "status"
+    ],
+    [
+     "active",
+     "br",
+     "passive",
+     "shield",
+     "spellName"
+    ],
+    [
+     "br",
+     "keywordName",
+     "magicDamage",
+     "recast",
+     "shield",
+     "specialRules",
+     "speed",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "23": {
+   "alias": "Tryndamere",
+   "basicos": 0.85,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "scaleAD",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "keywordMajor"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "233": {
+   "alias": "Briar",
+   "basicos": 0.76,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 3,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "rules",
+     "scaleArmor",
+     "scaleMR",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage",
+     "recast",
+     "speed"
+    ],
+    [
+     "br",
+     "charge",
+     "healing",
+     "keywordMajor",
+     "magicDamage",
+     "release",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "234": {
+   "alias": "Viego",
+   "basicos": 0.84,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "charge",
+     "magicDamage",
+     "release",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "235": {
+   "alias": "Senna",
+   "basicos": 0.85,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "healing",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "physicalDamage",
+     "shield"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "236": {
+   "alias": "Lucian",
+   "basicos": 0.81,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "attention",
+     "br",
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "br",
+     "spellName"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "recast",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "238": {
+   "alias": "Zed",
+   "basicos": 0.27,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "recast",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "energia"
+  },
+  "24": {
+   "alias": "Jax",
+   "basicos": 0.83,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage"
+    ],
+    [
+     "magicDamage",
+     "spellName"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "spellActive",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "240": {
+   "alias": "Kled",
+   "basicos": 0.47,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "speed"
+    ],
+    [
+     "magicDamage",
+     "shield",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "245": {
+   "alias": "Ekko",
+   "basicos": 0.18,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "healing",
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "246": {
+   "alias": "Qiyana",
+   "basicos": 0.31,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "li",
+     "physicalDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "speed",
+     "spellActive",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "25": {
+   "alias": "Morgana",
+   "basicos": 0.04,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName"
+    ],
+    [
+     "shield",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "254": {
+   "alias": "Vi",
+   "basicos": 0.49,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "charge",
+     "physicalDamage",
+     "release",
+     "spellName",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "physicalDamage",
+     "scaleArmor",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "26": {
+   "alias": "Zilean",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [],
+    [
+     "speed",
+     "status"
+    ],
+    [
+     "healing"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "266": {
+   "alias": "Aatrox",
+   "basicos": 0.75,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "magicDamage"
+    ],
+    [
+     "physicalDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "lifeSteal",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "healing",
+     "scaleAD",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "267": {
+   "alias": "Nami",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "li",
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "268": {
+   "alias": "Azir",
+   "basicos": 0.36,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "shield"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "27": {
+   "alias": "Singed",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 1,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "toggle"
+    ],
+    [
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "healing",
+     "scaleAP",
+     "scaleArmor",
+     "scaleMR",
+     "scaleMana",
+     "speed",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "28": {
+   "alias": "Evelynn",
+   "basicos": 0.08,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "li",
+     "magicDamage",
+     "scaleMR",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "healing",
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "29": {
+   "alias": "Twitch",
+   "basicos": 0.92,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "OnHit"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "br",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "spellName"
+    ],
+    [
+     "br",
+     "scaleAD"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "3": {
+   "alias": "Galio",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "charge",
+     "magicDamage",
+     "release",
+     "shield",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "30": {
+   "alias": "Karthus",
+   "basicos": 0.11,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "scaleMR",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleMana",
+     "spellPassive",
+     "toggle"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "31": {
+   "alias": "Chogath",
+   "basicos": 0.12,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 1
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "healing",
+     "trueDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "32": {
+   "alias": "Amumu",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "toggle"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "33": {
+   "alias": "Rammus",
+   "basicos": 0.28,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "34": {
+   "alias": "Anivia",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status",
+     "toggle"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "35": {
+   "alias": "Shaco",
+   "basicos": 0.63,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordStealth",
+     "physicalDamage",
+     "spellName"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "350": {
+   "alias": "Yuumi",
+   "basicos": 0.14,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "OnHit",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "rules",
+     "spellName",
+     "status"
+    ],
+    [
+     "OnHit",
+     "br",
+     "healing",
+     "keywordMajor",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "magicDamage",
+     "rules",
+     "shield",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "36": {
+   "alias": "DrMundo",
+   "basicos": 0.36,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "healing",
+     "speed"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "360": {
+   "alias": "Samira",
+   "basicos": 0.93,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "37": {
+   "alias": "Sona",
+   "basicos": 0.08,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br",
+     "passive"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "shield",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "speed",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "38": {
+   "alias": "Kassadin",
+   "basicos": 0.15,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "shield"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleMana",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "39": {
+   "alias": "Irelia",
+   "basicos": 0.45,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "charge",
+     "physicalDamage",
+     "release"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "4": {
+   "alias": "TwistedFate",
+   "basicos": 0.42,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "li",
+     "magicDamage",
+     "recast",
+     "scaleMana",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "magicDamage",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "40": {
+   "alias": "Janna",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "scaleAD",
+     "shield"
+    ],
+    [
+     "healing",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "41": {
+   "alias": "Gangplank",
+   "basicos": 0.47,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [],
+    [
+     "healing",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellName",
+     "status",
+     "trueDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "412": {
+   "alias": "Thresh",
+   "basicos": 0.24,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordStealth",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "shield"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "42": {
+   "alias": "Corki",
+   "basicos": 0.8,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "trueDamage"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "physicalDamage",
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "attention",
+     "br",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "420": {
+   "alias": "Illaoi",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "active",
+     "br",
+     "keywordMajor",
+     "passive",
+     "physicalDamage"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "421": {
+   "alias": "RekSai",
+   "basicos": 0.62,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "keywordMajor",
+     "speed"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage",
+     "trueDamage"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "427": {
+   "alias": "Ivern",
+   "basicos": 0.2,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "rules",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "spellActive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "429": {
+   "alias": "Kalista",
+   "basicos": 0.9,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "spellName"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "spellPassive"
+    ],
+    [
+     "attention",
+     "br",
+     "physicalDamage",
+     "scaleMana",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "43": {
+   "alias": "Karma",
+   "basicos": 0.03,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "healing",
+     "li",
+     "magicDamage",
+     "shield",
+     "speed",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "432": {
+   "alias": "Bard",
+   "basicos": 0.08,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "speed"
+    ],
+    [],
+    []
+   ],
+   "recurso": "mana"
+  },
+  "44": {
+   "alias": "Taric",
+   "basicos": 0.22,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "spellActive",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "scaleArmor",
+     "shield",
+     "spellPassive"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    []
+   ],
+   "recurso": "mana"
+  },
+  "45": {
+   "alias": "Veigar",
+   "basicos": 0.1,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "status"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "48": {
+   "alias": "Trundle",
+   "basicos": 0.56,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "speed"
+    ],
+    [
+     "status"
+    ],
+    [
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "497": {
+   "alias": "Rakan",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "recast",
+     "shield"
+    ],
+    [
+     "magicDamage",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "498": {
+   "alias": "Xayah",
+   "basicos": 0.86,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "i",
+     "speed"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "5": {
+   "alias": "XinZhao",
+   "basicos": 0.68,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "50": {
+   "alias": "Swain",
+   "basicos": 0.04,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "i"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "51": {
+   "alias": "Caitlyn",
+   "basicos": 0.88,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "spellName"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "physicalDamage",
+     "rules"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "516": {
+   "alias": "Ornn",
+   "basicos": 0.24,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "517": {
+   "alias": "Sylas",
+   "basicos": 0.15,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "healing",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "518": {
+   "alias": "Neeko",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "active",
+     "br",
+     "keywordStealth",
+     "magicDamage",
+     "passive",
+     "recast",
+     "rules",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "rules",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "523": {
+   "alias": "Aphelios",
+   "basicos": 0.83,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [],
+    [
+     "b",
+     "i"
+    ],
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "526": {
+   "alias": "Rell",
+   "basicos": 0.12,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "shield",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "shield",
+     "speed",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "speed",
+     "spellName"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "53": {
+   "alias": "Blitzcrank",
+   "basicos": 0.23,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 1
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "speed",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "54": {
+   "alias": "Malphite",
+   "basicos": 0.13,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "OnHit",
+     "br",
+     "physicalDamage",
+     "scaleArmor",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "attackSpeed",
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "55": {
+   "alias": "Katarina",
+   "basicos": 0.1,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "keywordMajor",
+     "speed"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "scaleLevel"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "555": {
+   "alias": "Pyke",
+   "basicos": 0.17,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "hold",
+     "physicalDamage",
+     "status",
+     "tap"
+    ],
+    [
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "danger",
+     "physicalDamage",
+     "recast",
+     "scaleAD"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "56": {
+   "alias": "Nocturne",
+   "basicos": 0.66,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "speed"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "57": {
+   "alias": "Maokai",
+   "basicos": 0.02,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "58": {
+   "alias": "Renekton",
+   "basicos": 0.4,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "shield",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "recast",
+     "scaleArmor"
+    ],
+    [
+     "healing",
+     "keywordMajor",
+     "magicDamage"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "59": {
+   "alias": "JarvanIV",
+   "basicos": 0.58,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "scaleArmor",
+     "spellName",
+     "status"
+    ],
+    [
+     "shield",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "6": {
+   "alias": "Urgot",
+   "basicos": 0.77,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 3,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "speed",
+     "spellActive",
+     "spellPassive",
+     "status",
+     "toggle"
+    ],
+    [
+     "physicalDamage",
+     "shield",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "60": {
+   "alias": "Elise",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "keywordMajor",
+     "status"
+    ],
+    [
+     "keywordMajor"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "61": {
+   "alias": "Orianna",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "shield",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "62": {
+   "alias": "MonkeyKing",
+   "basicos": 0.66,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "rules",
+     "scaleArmor"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "speed",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "63": {
+   "alias": "Brand",
+   "basicos": 0.03,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "64": {
+   "alias": "LeeSin",
+   "basicos": 0.41,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordStealth",
+     "physicalDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "recast",
+     "shield"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "energia"
+  },
+  "67": {
+   "alias": "Vayne",
+   "basicos": 0.86,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "rules"
+    ],
+    [
+     "spellPassive",
+     "trueDamage"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "keywordStealth",
+     "li",
+     "physicalDamage",
+     "speed",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "68": {
+   "alias": "Rumble",
+   "basicos": 0.18,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "attention",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "rules"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "scaleMR",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "69": {
+   "alias": "Cassiopeia",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 1,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "magicDamage",
+     "scaleMana"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "7": {
+   "alias": "Leblanc",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "rules"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "711": {
+   "alias": "Vex",
+   "basicos": 0.06,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "shield"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "72": {
+   "alias": "Skarner",
+   "basicos": 0.48,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "physicalDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "shield",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "74": {
+   "alias": "Heimerdinger",
+   "basicos": 0.11,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "75": {
+   "alias": "Nasus",
+   "basicos": 0.52,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage"
+    ],
+    [
+     "attackSpeed",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "scaleArmor"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "76": {
+   "alias": "Nidalee",
+   "basicos": 0.17,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "attackSpeed",
+     "healing",
+     "keywordMajor"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "77": {
+   "alias": "Udyr",
+   "basicos": 0.73,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "OnHit",
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "physicalDamage",
+     "spellActive"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "shield",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "speed",
+     "spellActive",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "spellActive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "777": {
+   "alias": "Yone",
+   "basicos": 0.82,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "shield"
+    ],
+    [
+     "br",
+     "recast",
+     "speed"
+    ],
+    [
+     "magicDamage",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "78": {
+   "alias": "Poppy",
+   "basicos": 0.3,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 1,
+    "ralentiza": 3,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "speed",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "charge",
+     "physicalDamage",
+     "release",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "79": {
+   "alias": "Gragas",
+   "basicos": 0.16,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "799": {
+   "alias": "Ambessa",
+   "basicos": 0.73,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "spellActive"
+    ],
+    [
+     "physicalDamage",
+     "shield"
+    ],
+    [
+     "physicalDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "armorPen",
+     "attention",
+     "br",
+     "healing",
+     "physicalDamage",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "energia"
+  },
+  "8": {
+   "alias": "Vladimir",
+   "basicos": 0.15,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "br",
+     "healing",
+     "keyword",
+     "magicDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "br",
+     "charge",
+     "magicDamage",
+     "release",
+     "status"
+    ],
+    [
+     "healing",
+     "magicDamage"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "80": {
+   "alias": "Pantheon",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "scaleArmor",
+     "scaleMR",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "800": {
+   "alias": "Mel",
+   "basicos": 0.07,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "shield",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "rules",
+     "spellActive",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "804": {
+   "alias": "Yunara",
+   "basicos": 0.88,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "OnHit",
+     "attackSpeed",
+     "br",
+     "evolve",
+     "keywordMajor",
+     "magicDamage",
+     "physicalDamage",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "speed"
+    ],
+    [
+     "keywordMajor"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "805": {
+   "alias": "Locke",
+   "basicos": 0.2,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "healing",
+     "recast",
+     "speed",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "81": {
+   "alias": "Ezreal",
+   "basicos": 0.69,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "physicalDamage"
+    ],
+    [
+     "magicDamage",
+     "scaleMana"
+    ],
+    [
+     "magicDamage",
+     "spellName"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "82": {
+   "alias": "Mordekaiser",
+   "basicos": 0.22,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "active",
+     "br",
+     "healing",
+     "passive",
+     "recast",
+     "shield"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "magicPen",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "83": {
+   "alias": "Yorick",
+   "basicos": 0.61,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage",
+     "recast"
+    ],
+    [
+     "healing"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "scaleArmor",
+     "speed",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "magicDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "84": {
+   "alias": "Akali",
+   "basicos": 0.25,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "energia"
+  },
+  "85": {
+   "alias": "Kennen",
+   "basicos": 0.24,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage"
+    ],
+    [
+     "OnHit",
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellName",
+     "spellPassive"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage",
+     "recast",
+     "speed"
+    ],
+    [
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR"
+    ]
+   ],
+   "recurso": "energia"
+  },
+  "86": {
+   "alias": "Garen",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 1
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "speed",
+     "status"
+    ],
+    [
+     "attention",
+     "br",
+     "scaleArmor",
+     "scaleMR",
+     "shield",
+     "slow",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "scaleArmor"
+    ],
+    [
+     "trueDamage"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "875": {
+   "alias": "Sett",
+   "basicos": 0.4,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "speed"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "shield",
+     "spellActive",
+     "spellPassive",
+     "trueDamage"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "876": {
+   "alias": "Lillia",
+   "basicos": 0.18,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "speed",
+     "spellActive",
+     "spellPassive",
+     "trueDamage"
+    ],
+    [
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "887": {
+   "alias": "Gwen",
+   "basicos": 0.69,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "rules",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "recast",
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "OnHit",
+     "attackSpeed",
+     "br",
+     "magicDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "spellActive",
+     "spellName",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "888": {
+   "alias": "Renata",
+   "basicos": 0.16,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "healing",
+     "rules",
+     "speed"
+    ],
+    [
+     "magicDamage",
+     "shield",
+     "status"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "89": {
+   "alias": "Leona",
+   "basicos": 0.18,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "893": {
+   "alias": "Aurora",
+   "basicos": 0.14,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 3,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "keywordStealth",
+     "speed"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "recast",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "895": {
+   "alias": "Nilah",
+   "basicos": 0.79,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "healing",
+     "physicalDamage",
+     "shield",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "speed"
+    ],
+    [
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "healing",
+     "physicalDamage",
+     "shield",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "897": {
+   "alias": "KSante",
+   "basicos": 0.51,
+   "control": {
+    "inmoviliza": 3,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 3,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "status",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "shield"
+    ],
+    [
+     "attackSpeed",
+     "br",
+     "healing",
+     "keywordMajor",
+     "omnivamp",
+     "physicalDamage",
+     "scaleArmor",
+     "scaleMR",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "9": {
+   "alias": "FiddleSticks",
+   "basicos": 0.05,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 1
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "spellActive",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "90": {
+   "alias": "Malzahar",
+   "basicos": 0.11,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 1
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "rules",
+     "scaleMana",
+     "spellName"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "901": {
+   "alias": "Smolder",
+   "basicos": 0.79,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 2,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "keywordMajor",
+     "li",
+     "magicDamage",
+     "physicalDamage",
+     "scaleMana",
+     "spellName",
+     "trueDamage"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage",
+     "speed",
+     "spellName"
+    ],
+    [
+     "br",
+     "healing",
+     "physicalDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "902": {
+   "alias": "Milio",
+   "basicos": 0.09,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": true,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "recast",
+     "spellName"
+    ],
+    [
+     "br",
+     "shield",
+     "speed"
+    ],
+    [
+     "healing",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "904": {
+   "alias": "Zaahen",
+   "basicos": 0.41,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 1,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "physicalDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "physicalDamage"
+    ],
+    [
+     "armorPen",
+     "br",
+     "healing",
+     "physicalDamage",
+     "spellActive",
+     "spellPassive"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "91": {
+   "alias": "Talon",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "physicalDamage"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [],
+    [
+     "br",
+     "keywordStealth",
+     "physicalDamage",
+     "speed",
+     "spellName"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "910": {
+   "alias": "Hwei",
+   "basicos": 0.08,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 3,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [
+     "br"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "scaleMana",
+     "shield",
+     "speed",
+     "spellName"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "spellName",
+     "status"
+    ],
+    [
+     "br",
+     "magicDamage",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "92": {
+   "alias": "Riven",
+   "basicos": 0.58,
+   "control": {
+    "inmoviliza": 2,
+    "otros": 0,
+    "ralentiza": 0,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "physicalDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "physicalDamage",
+     "status"
+    ],
+    [
+     "shield"
+    ],
+    [
+     "br",
+     "physicalDamage",
+     "recast"
+    ]
+   ],
+   "recurso": "otro"
+  },
+  "950": {
+   "alias": "Naafiri",
+   "basicos": 0.61,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": true,
+   "desplazamientos": 2,
+   "escudo_a_otros": false,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage",
+     "recast"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "speed"
+    ],
+    [
+     "br",
+     "healing",
+     "keywordMajor",
+     "physicalDamage"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "shield",
+     "status"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "96": {
+   "alias": "KogMaw",
+   "basicos": 0.84,
+   "control": {
+    "inmoviliza": 0,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": false,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "magicDamage",
+     "scaleArmor",
+     "scaleMR",
+     "spellActive",
+     "spellPassive"
+    ],
+    [
+     "OnHit",
+     "magicDamage"
+    ],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "healing",
+     "magicDamage",
+     "scaleMana"
+    ]
+   ],
+   "recurso": "mana"
+  },
+  "98": {
+   "alias": "Shen",
+   "basicos": 0.34,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 2,
+   "escudo_a_otros": true,
+   "escudo_propio": true,
+   "huella": [
+    [],
+    [
+     "attackSpeed",
+     "br",
+     "keywordMajor",
+     "magicDamage",
+     "status"
+    ],
+    [
+     "br",
+     "keywordMajor"
+    ],
+    [
+     "br",
+     "keywordMajor",
+     "physicalDamage",
+     "spellActive",
+     "spellName",
+     "spellPassive",
+     "status"
+    ],
+    [
+     "keywordMajor",
+     "shield"
+    ]
+   ],
+   "recurso": "energia"
+  },
+  "99": {
+   "alias": "Lux",
+   "basicos": 0.08,
+   "control": {
+    "inmoviliza": 1,
+    "otros": 0,
+    "ralentiza": 1,
+    "silencia": 0
+   },
+   "cura_a_otros": false,
+   "cura_propia": false,
+   "desplazamientos": 0,
+   "escudo_a_otros": true,
+   "escudo_propio": false,
+   "huella": [
+    [],
+    [
+     "magicDamage",
+     "status"
+    ],
+    [
+     "shield"
+    ],
+    [
+     "magicDamage",
+     "recast",
+     "status"
+    ],
+    [
+     "magicDamage"
+    ]
+   ],
+   "recurso": "mana"
+  }
+ },
+ "formato": 1,
+ "parche": "16.23"
+}

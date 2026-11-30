@@ -1,0 +1,14 @@
+{
+ "formato": 1,
+ "tablas": [
+  {
+   "archivo": "rasgos-16.23.json",
+   "bytes": 107740,
+   "formato": 1,
+   "generador_sha256": "346e5262c3fae88dee65f43a8ef4d930bce655924079276ab8945a218a66fe40",
+   "parche": "16.23",
+   "resumen_sha256": "37423f5453298b5735b9c566e0744c60c2ec3cc507ae56abeeee79937c857097",
+   "sha256": "43cc9363b7229d72d41d066c9e8fe5ca1ac11adb14290d03e4af2d361642c7e1"
+  }
+ ]
+}
