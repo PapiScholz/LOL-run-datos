@@ -1,0 +1,13 @@
+{
+ "corridas": [
+  {
+   "inicio": "2026-12-02T20:28:05Z",
+   "motivo": "prueba con 5 campeones: 5 campeones con ítems, 0 faltan, 0 sin posición",
+   "pedidos": 11,
+   "programada": false,
+   "resultado": "publicada"
+  }
+ ],
+ "entradas": [],
+ "formato": 1
+}
