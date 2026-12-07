@@ -1,6 +1,13 @@
 {
  "corridas": [
   {
+   "inicio": "2026-12-07T14:09:40Z",
+   "motivo": "173 campeones con ítems, 0 faltan, 0 sin posición",
+   "pedidos": 347,
+   "programada": true,
+   "resultado": "publicada"
+  },
+  {
    "inicio": "2026-12-02T20:28:05Z",
    "motivo": "prueba con 5 campeones: 5 campeones con ítems, 0 faltan, 0 sin posición",
    "pedidos": 11,
@@ -8,6 +15,13 @@
    "resultado": "publicada"
   }
  ],
- "entradas": [],
+ "entradas": [
+  {
+   "archivo": "tipicos-2026-12-07.json",
+   "bytes": 14944,
+   "fecha": "2026-12-07",
+   "sha256": "08322f2036e1469a47ca292ab3afabaa3004e6dc79d1c9db03f782626ce6234b"
+  }
+ ],
  "formato": 1
 }
