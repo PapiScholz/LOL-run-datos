@@ -1,6 +1,13 @@
 {
  "corridas": [
   {
+   "inicio": "2026-12-14T22:02:36Z",
+   "motivo": "173 campeones con ítems, 0 faltan, 0 sin posición",
+   "pedidos": 347,
+   "programada": false,
+   "resultado": "publicada"
+  },
+  {
    "inicio": "2026-12-14T19:59:05Z",
    "motivo": "173 campeones con ítems, 0 faltan, 0 sin posición",
    "pedidos": 347,
