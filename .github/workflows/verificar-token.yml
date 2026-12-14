@@ -1,0 +1,31 @@
+# Verifica que el secret LOLRUN_TOKEN puede hacer lo que opgg.yml y rasgos.yml le piden sobre
+# PapiScholz/LOL-run: leer el código y crear la etiqueta `control` de los issues de control. No toca
+# op.gg ni escribe datos. Sólo a mano.
+name: verificar-token
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: PapiScholz/LOL-run
+          token: ${{ secrets.LOLRUN_TOKEN }}
+          path: codigo
+          sparse-checkout: README.md
+
+      - name: Etiqueta control en LOL-run (Issues lectura y escritura)
+        env:
+          GH_TOKEN: ${{ secrets.LOLRUN_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh label create control --repo PapiScholz/LOL-run --force \
+            --color B60205 --description "Control de publicacion del motor de runas"
+          gh issue list --repo PapiScholz/LOL-run --label control --state open --json number --jq length
