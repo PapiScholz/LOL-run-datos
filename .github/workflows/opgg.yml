@@ -1,0 +1,245 @@
+# Publica el archivo semanal de ítems típicos (aram + posición más jugada de Grieta, por campeón)
+# en PapiScholz/LOL-run-datos (ADR 0007): `tipicos-<fecha>.json` y `indice-semanal.json`.
+#
+# Pide a op.gg la lista de campeones y, por campeón, ARAM y su posición más jugada: ~347 pedidos,
+# uno cada 2 segundos (~12 min una corrida completa). El tope es de 700 pedidos en 7 días
+# corridos, sumando programadas y manuales; lo hace cumplir publicar_tipicos.py, que se niega a
+# empezar si con los suyos pasaría de ahí. Cada corrida, publique o falle, deja su cuenta en
+# indice-semanal.json, y el paso de commit corre siempre para que esa cuenta no se pierda.
+#
+# Trigger: semanal (lunes 03:41 UTC; rasgos.yml corre todos los días a las 09:17) y a mano. El
+# horario se agregó con la corrida de prueba de la tarea 18 en verde (2026-12-02: `limite: 5`,
+# 11 pedidos, op.gg respondió desde GitHub). Una corrida con `limite` deja su cuenta en
+# indice-semanal.json (motivo "prueba con N campeones: ...") pero NO escribe `tipicos-<fecha>.json`
+# ni agrega una entrada: un archivo de 5 campeones no puede quedar como el semanal vigente.
+# `--programada` depende del evento (`github.event_name == 'schedule'`).
+#
+# Foto de páginas (tarea 45, SPEC-control.md): un paso aparte después de los típicos escribe
+# `foto.json` en LOL-run-datos con las páginas de runas de cada campeón en ARAM y en su posición más
+# jugada de Grieta; lo commitea el mismo paso de commit que lo demás. NO pide nada a op.gg: las
+# respuestas traen `runes` y `core_items` juntos, así que publicar_tipicos.py deja lo que bajó en
+# $RESPUESTAS (carpeta temporal del runner, fuera del repo de datos) y publicar_foto.py lo lee. Los
+# pedidos son los mismos ~347 de arriba, uno por URL, con sus topes (500 por corrida, 700 en 7 días) y
+# la pausa de 2 segundos. La foto corre aunque los típicos hayan fallado (el control de publicación
+# necesita la foto, no los típicos), pero no si ellos no corrieron (sin respuestas no hay foto) ni si se
+# canceló.
+#
+# Reajuste del factor (tarea 49, SPEC-control.md, "Factor"): después de commitear la foto, el mismo job
+# corre el control de publicación sobre ella y, según el resultado, `tools/reajustar_factor.py` cierra
+# los issues `control` abiertos (el control pasa), escribe el factor de winrate nuevo en REGLAS.md y lo
+# commitea a `main` de PapiScholz/LOL-run (el único fallo es el desvío del factor y las verificaciones del
+# motor pasan) o abre/comenta un issue `control` (cualquier otro fallo, o un reajuste que no se pudo
+# hacer). El push usa el secret LOLRUN_TOKEN, así que sí dispara ci.yml en LOL-run sobre ese commit, además
+# de las verificaciones que corre el propio job antes de pushear.
+# Corre en Linux, como el gate de Docker: necesita las bibliotecas de Tauri (apt) y el export del
+# frontend (`out/`), porque `generate_context!` lo exige al compilar en release. El control lee
+# LOL-run-datos por raw.githubusercontent.com, que puede tardar unos minutos en ver el push de la foto
+# recién commiteada: si es así mide con la foto de la semana anterior, que sigue siendo válida (14 días).
+#
+# Alarma: si fallan dos corridas programadas seguidas, el publicador lo marca en sus salidas
+# (`abrir_issue`) y el último paso abre un issue en PapiScholz/LOL-run con LOLRUN_TOKEN, o comenta el que
+# ya esté abierto.
+#
+# DÓNDE CORRE: en PapiScholz/LOL-run-datos, que es público (minutos de Actions gratis), no en LOL-run
+# (privado, con cupo mensual). La copia canónica es `tools/flujos-datos/opgg.yml` de LOL-run, que es la que
+# testea `tools/test_flujos.py`; la de `.github/workflows/` de LOL-run-datos tiene que ser idéntica, y el
+# primer paso del job lo verifica (si difieren, falla antes de pedir nada). Para cambiarlo: editar la de
+# LOL-run y copiarla tal cual a LOL-run-datos.
+#
+# Credenciales: LOL-run-datos se escribe con el GITHUB_TOKEN de su propio workflow (`contents: write`). LOL-run
+# (privado) se lee y se escribe con el secret LOLRUN_TOKEN de LOL-run-datos: un token fine-grained con acceso
+# SOLO a PapiScholz/LOL-run, permisos Contents (lectura y escritura) e Issues (lectura y escritura). No usar
+# RELEASES_TOKEN: puede reemplazar instaladores. Los logs de un repo público los ve cualquiera: ningún paso
+# imprime código ni secretos, pero un error de compilación mostraría líneas del motor.
+name: opgg
+
+on:
+  schedule:
+    - cron: "41 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Cantidad de campeones a pedir (vacío = todos). La prueba de la spec usa 5."
+        required: false
+        default: ""
+        type: string
+
+# `contents: write` es para el push a LOL-run-datos (este repo). LOL-run se toca sólo con LOLRUN_TOKEN.
+permissions:
+  contents: write
+
+# Grupo compartido con rasgos.yml: los dos escriben en LOL-run-datos y sus pushes nunca se cruzan.
+# Sin cancelar la corrida en curso.
+concurrency:
+  group: lol-run-datos
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    # Una corrida completa son ~347 pedidos a op.gg a 2 s cada uno (~12 min), más los tests y la
+    # bajada de las fichas; 30 deja margen para un día lento sin colgar el grupo de concurrencia. La
+    # foto no suma pedidos (lee las respuestas de los típicos) y tarda segundos.
+    # El publicador corta por su cuenta a los 20 minutos de pedir (TIEMPO_MAXIMO en
+    # publicar_tipicos.py) y registra la corrida con su cuenta. Después del commit de la foto, el reajuste
+    # compila el motor (en frío ~10 min con las 489 crates; con la caché de rust-cache, 2 o 3) y corre los
+    # escenarios, clippy y los tests del motor: 60 es la red de seguridad de todo junto y no debería
+    # dispararse.
+    timeout-minutes: 60
+    steps:
+      # Los datos (este repo) en `datos/`, con el GITHUB_TOKEN, y el código de LOL-run en `codigo/`: `main`
+      # completo y con los tags (el control lee el acierto publicado del último tag) para commitear y pushear
+      # el reajuste sobre él.
+      - uses: actions/checkout@v4
+        with:
+          path: datos
+
+      - uses: actions/checkout@v4
+        with:
+          repository: PapiScholz/LOL-run
+          ref: main
+          token: ${{ secrets.LOLRUN_TOKEN }}
+          fetch-depth: 0
+          fetch-tags: true
+          path: codigo
+
+      - name: Este workflow es igual a su copia canónica de LOL-run
+        run: cmp datos/.github/workflows/opgg.yml codigo/tools/flujos-datos/opgg.yml
+
+      - name: Tests del generador y del publicador
+        run: python3 -I -B -m unittest discover -s codigo/tools -p "test_*.py"
+
+      - name: Parche vigente (mayor.menor de ddragon)
+        id: parche
+        run: |
+          set -euo pipefail
+          v=$(curl -fsS --retry 3 https://ddragon.leagueoflegends.com/api/versions.json \
+              | python3 -I -c 'import json,sys; print(json.load(sys.stdin)[0])')
+          p=$(echo "$v" | cut -d. -f1,2)
+          [[ "$p" =~ ^[0-9]+\.[0-9]+$ ]] || { echo "parche ilegible: $v"; exit 1; }
+          echo "parche=$p" >> "$GITHUB_OUTPUT"
+          echo "ddragon $v -> parche $p"
+
+      - name: Pedir a op.gg y escribir el archivo semanal
+        id: tipicos
+        env:
+          PARCHE: ${{ steps.parche.outputs.parche }}
+          LIMITE: ${{ inputs.limite }}
+          PROGRAMADA: ${{ github.event_name == 'schedule' }}
+          RESPUESTAS: ${{ runner.temp }}/opgg-respuestas.json
+        run: |
+          set -euo pipefail
+          args=()
+          if [ -n "$LIMITE" ]; then args+=(--limite "$LIMITE"); fi
+          if [ "$PROGRAMADA" = "true" ]; then args+=(--programada); fi
+          python3 -I -B codigo/tools/publicar_tipicos.py datos "$PARCHE" --respuestas "$RESPUESTAS" "${args[@]}"
+
+      - name: Foto semanal de páginas de runas
+        if: ${{ !cancelled() && steps.tipicos.outcome != 'skipped' }}
+        env:
+          PARCHE: ${{ steps.parche.outputs.parche }}
+          LIMITE: ${{ inputs.limite }}
+          RESPUESTAS: ${{ runner.temp }}/opgg-respuestas.json
+        run: |
+          set -euo pipefail
+          args=()
+          if [ -n "$LIMITE" ]; then args+=(--limite "$LIMITE"); fi
+          python3 -I -B codigo/tools/publicar_foto.py datos "$PARCHE" "$RESPUESTAS" "${args[@]}"
+
+      # Corre siempre: el publicador deja su cuenta en indice-semanal.json también cuando falla (o
+      # se niega por el tope), y esa cuenta tiene que llegar a LOL-run-datos. Si el publicador
+      # falló, este paso no lo tapa: el job ya está en rojo por el paso anterior.
+      - name: Commit en LOL-run-datos
+        if: always()
+        run: |
+          set -euo pipefail
+          if [ ! -d datos/.git ]; then
+            echo "sin checkout de datos: nada que commitear"
+            exit 0
+          fi
+          cd datos
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "sin cambios"
+            exit 0
+          fi
+          shopt -s nullglob
+          git config user.name "lol-run-opgg"
+          git config user.email "lol-run-opgg@users.noreply.github.com"
+          git add indice-semanal.json tipicos-*.json foto*.json
+          git commit -m "Típicos y foto $(date -u +%F) (parche ${{ steps.parche.outputs.parche }})"
+          git push origin HEAD:main
+
+      # --- Reajuste del factor de winrate (tarea 49) ---
+      - name: Dependencias de Tauri para compilar en Linux
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev libsoup-3.0-dev libssl-dev
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: codigo/pnpm-lock.yaml
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: codigo/src-tauri
+          # Como en ci.yml: sin esto una corrida roja no guarda la caché y la siguiente compila todo de nuevo.
+          cache-on-failure: true
+
+      - name: Exportar el frontend (lo exige la compilación en release)
+        working-directory: codigo
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          pnpm build
+
+      # El control NO lleva LOLRUN_ISSUE_CONTROL: el issue lo maneja el paso siguiente, y con uno abierto el
+      # control fallaría siempre y nunca podría "volver a pasar". Que el control falle no es que este paso
+      # falle: el veredicto va en el JSON, y si cargo no lo deja (no compiló, no pudo leer los datos) el
+      # paso siguiente se niega y el job queda en rojo.
+      - name: Control de publicación sobre la foto nueva
+        working-directory: codigo/src-tauri
+        env:
+          LOLRUN_CONTROL_SIEMPRE: "1"
+          LOLRUN_CONTROL_JSON: ${{ runner.temp }}/control-semanal.json
+        run: |
+          set -uo pipefail
+          rm -f "$LOLRUN_CONTROL_JSON"
+          cargo test --release --test control_publicacion -- --ignored --nocapture && salida=0 || salida=$?
+          echo "cargo salió con $salida; el resultado está en $LOLRUN_CONTROL_JSON"
+
+      - name: Reajustar el factor de winrate o abrir el issue de control
+        env:
+          GH_TOKEN: ${{ secrets.LOLRUN_TOKEN }}
+          CONTROL_JSON: ${{ runner.temp }}/control-semanal.json
+          URL_CORRIDA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 -I -B codigo/tools/reajustar_factor.py --repo codigo --json "$CONTROL_JSON" --corrida "$URL_CORRIDA"
+
+      - name: Abrir issue tras dos corridas programadas fallidas
+        if: always() && steps.tipicos.outputs.abrir_issue == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.LOLRUN_TOKEN }}
+          MOTIVO: ${{ steps.tipicos.outputs.motivo }}
+          URL_CORRIDA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          titulo="opgg: dos corridas programadas seguidas fallaron"
+          printf 'Motivo: %s\n\nCorrida: %s\n' "$MOTIVO" "$URL_CORRIDA" > cuerpo-issue.md
+          existente=$(gh issue list --repo PapiScholz/LOL-run --state open \
+              --search "\"$titulo\" in:title" --json number,title \
+              --jq "[.[] | select(.title == \"$titulo\")][0].number // empty")
+          if [ -n "$existente" ]; then
+            gh issue comment "$existente" --repo PapiScholz/LOL-run --body-file cuerpo-issue.md
+          else
+            gh issue create --repo PapiScholz/LOL-run --title "$titulo" --body-file cuerpo-issue.md
+          fi

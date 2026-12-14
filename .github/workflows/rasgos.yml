@@ -1,0 +1,215 @@
+# Publica la tabla de rasgos del parche vigente en PapiScholz/LOL-run-datos (ADR 0005) y, en pasos
+# propios después de ese commit, el archivo de pelea del mismo parche (ADR 0007).
+#
+# Corre una vez por día y a mano. Si nada cambió desde la última publicación de ese parche
+# (mismo champion-summary y mismo generador), publicar_rasgos.py sale sin bajar los kits y
+# no hay commit. Sin tags ni releases. El archivo de pelea sigue la misma regla con
+# publicar_pelea.py. Va DESPUÉS del push de los rasgos y con su propio commit: si falla, los
+# rasgos del día ya están pushados y el job termina en rojo (sin continue-on-error a propósito).
+#
+# Antes de publicar el archivo de pelea se mide su acierto (tarea 50, SPEC-control.md, "Acierto del
+# archivo de pelea"): publicar_pelea.py lo genera a una carpeta temporal, el control corre dos veces
+# (con el archivo hoy publicado y con el candidato, contra la misma foto) y tools/regla_pelea.py decide.
+# Si no se publica, abre un issue `control` y el job sale en rojo sin escribir nada en `datos/`.
+#
+# DÓNDE CORRE: en PapiScholz/LOL-run-datos, que es público (minutos de Actions gratis), no en LOL-run
+# (privado, con cupo mensual). La copia canónica es `tools/flujos-datos/rasgos.yml` de LOL-run, que es la que
+# testea `tools/test_flujos.py`; la de `.github/workflows/` de LOL-run-datos tiene que ser idéntica, y el
+# primer paso del job lo verifica. Para cambiarlo: editar la de LOL-run y copiarla tal cual a LOL-run-datos.
+#
+# Credenciales: LOL-run-datos se escribe con el GITHUB_TOKEN de su propio workflow (`contents: write`). LOL-run
+# (privado) se lee, y sus issues de control se abren, con el secret LOLRUN_TOKEN de LOL-run-datos (token
+# fine-grained SOLO sobre PapiScholz/LOL-run: Contents e Issues). No usar RELEASES_TOKEN: puede reemplazar
+# instaladores. Los logs de un repo público los ve cualquiera.
+name: rasgos
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+# `contents: write` es para el push a LOL-run-datos (este repo). LOL-run se toca sólo con LOLRUN_TOKEN.
+permissions:
+  contents: write
+
+# Grupo compartido con opgg.yml: los dos escriben en LOL-run-datos y sus pushes nunca se cruzan.
+# Sin cancelar la corrida en curso.
+concurrency:
+  group: lol-run-datos
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    # 30 y no 20: el archivo de pelea baja ~527 archivos de CommunityDragon y Data Dragon, de a uno
+    # (medido a ~0,3 s por pedido: ~3 min un día normal), además de los tests y los kits de rasgos.
+    # El margen cubre un día lento de la CDN (hasta 60 s de timeout y 4 intentos por pedido). Los días con un
+    # archivo de pelea nuevo se suma compilar el motor para medirlo (en frío ~10 min con las 489 crates; con
+    # la caché de rust-cache, 2 o 3) y correr el control dos veces: 45 cubre el peor caso de todo junto.
+    timeout-minutes: 45
+    steps:
+      # Los datos (este repo) en `datos/`, con el GITHUB_TOKEN, y el código de LOL-run en `codigo/`.
+      - uses: actions/checkout@v4
+        with:
+          path: datos
+
+      - uses: actions/checkout@v4
+        with:
+          repository: PapiScholz/LOL-run
+          token: ${{ secrets.LOLRUN_TOKEN }}
+          path: codigo
+
+      - name: Este workflow es igual a su copia canónica de LOL-run
+        run: cmp datos/.github/workflows/rasgos.yml codigo/tools/flujos-datos/rasgos.yml
+
+      - name: Tests del generador y del publicador
+        run: python3 -I -B -m unittest discover -s codigo/tools -p "test_*.py"
+
+      - name: Parche vigente (mayor.menor de ddragon)
+        id: parche
+        run: |
+          set -euo pipefail
+          v=$(curl -fsS --retry 3 https://ddragon.leagueoflegends.com/api/versions.json \
+              | python3 -I -c 'import json,sys; print(json.load(sys.stdin)[0])')
+          p=$(echo "$v" | cut -d. -f1,2)
+          [[ "$p" =~ ^[0-9]+\.[0-9]+$ ]] || { echo "parche ilegible: $v"; exit 1; }
+          echo "parche=$p" >> "$GITHUB_OUTPUT"
+          echo "ddragon $v -> parche $p"
+
+      - name: Generar y escribir tabla e índice
+        run: python3 -I -B codigo/tools/publicar_rasgos.py datos "${{ steps.parche.outputs.parche }}"
+
+      - name: Commit en LOL-run-datos
+        working-directory: datos
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "sin cambios"
+            exit 0
+          fi
+          git config user.name "lol-run-rasgos"
+          git config user.email "lol-run-rasgos@users.noreply.github.com"
+          git add -A
+          git commit -m "Rasgos ${{ steps.parche.outputs.parche }}"
+          git push origin HEAD:main
+
+      # --- Archivo de pelea: generar, medir el acierto, publicar (tarea 50, SPEC-control.md) ---
+      # `--solo-generar` pasa todos los chequeos de publicar_pelea.py y deja el candidato en una carpeta
+      # temporal, sin tocar `datos/`. Si no hay nada que publicar (`sin_cambios`) no deja nada y los pasos
+      # de medir y escribir se saltan; si hay uno vigente, deja una copia como `publicado.json`.
+      - name: Generar el archivo de pelea candidato
+        id: pelea
+        env:
+          PARCHE: ${{ steps.parche.outputs.parche }}
+          CANDIDATA: ${{ runner.temp }}/pelea-candidata
+        run: |
+          set -euo pipefail
+          python3 -I -B codigo/tools/publicar_pelea.py datos "$PARCHE" --solo-generar "$CANDIDATA"
+          if [ -f "$CANDIDATA/pelea-$PARCHE.json" ]; then echo "hay_candidato=true" >> "$GITHUB_OUTPUT"; fi
+          if [ -f "$CANDIDATA/publicado.json" ]; then echo "hay_publicado=true" >> "$GITHUB_OUTPUT"; fi
+
+      # Preparar el control: compila el motor y lo corre dos veces (con el publicado y con el candidato).
+      # Linux, como el gate de Docker: bibliotecas de Tauri por apt y el export del frontend, que la
+      # compilación en release exige. Sólo cuando hay candidato: los días sin cambios no pagan nada de esto.
+      - name: Dependencias de Tauri para compilar en Linux
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev libsoup-3.0-dev libssl-dev
+
+      - uses: pnpm/action-setup@v4
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: codigo/pnpm-lock.yaml
+
+      - uses: dtolnay/rust-toolchain@stable
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+
+      - uses: Swatinem/rust-cache@v2
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        with:
+          workspaces: codigo/src-tauri
+          # Como en ci.yml: sin esto una corrida roja no guarda la caché y la siguiente compila todo de nuevo.
+          cache-on-failure: true
+
+      - name: Exportar el frontend (lo exige la compilación en release)
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        working-directory: codigo
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          pnpm build
+
+      # Los dos controles miden contra la misma foto vigente (el parche del archivo puede ser otro: el día
+      # que sale un parche nuevo la foto todavía es del anterior). Que el control falle por otra cosa (el
+      # factor desviado, una foto vieja) no es que este paso falle: sólo importa el acierto del JSON, y si
+      # cargo no lo deja el paso de la regla se niega y el job queda en rojo. Sin LOLRUN_ISSUE_CONTROL: un
+      # issue abierto no tiene que ver con cuánto acierta el archivo.
+      - name: Control con el archivo de pelea publicado
+        if: ${{ steps.pelea.outputs.hay_publicado == 'true' }}
+        working-directory: codigo/src-tauri
+        env:
+          LOLRUN_PELEA_CANDIDATA: ${{ runner.temp }}/pelea-candidata/publicado.json
+          LOLRUN_CONTROL_JSON: ${{ runner.temp }}/control-publicado.json
+        run: |
+          set -uo pipefail
+          rm -f "$LOLRUN_CONTROL_JSON"
+          cargo test --release --test control_publicacion -- --ignored --nocapture && salida=0 || salida=$?
+          echo "cargo salió con $salida; el resultado está en $LOLRUN_CONTROL_JSON"
+
+      - name: Control con el archivo de pelea candidato
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        working-directory: codigo/src-tauri
+        env:
+          LOLRUN_PELEA_CANDIDATA: ${{ runner.temp }}/pelea-candidata/pelea-${{ steps.parche.outputs.parche }}.json
+          LOLRUN_CONTROL_JSON: ${{ runner.temp }}/control-candidato.json
+        run: |
+          set -uo pipefail
+          rm -f "$LOLRUN_CONTROL_JSON"
+          cargo test --release --test control_publicacion -- --ignored --nocapture && salida=0 || salida=$?
+          echo "cargo salió con $salida; el resultado está en $LOLRUN_CONTROL_JSON"
+
+      # Si la regla no deja publicar, abre (o comenta) el issue de control y sale con 1: el job queda en
+      # rojo y el paso que escribe el archivo no corre. El archivo vigente sigue sirviendo.
+      - name: Regla del acierto del archivo de pelea
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.LOLRUN_TOKEN }}
+          HAY_PUBLICADO: ${{ steps.pelea.outputs.hay_publicado }}
+          CONTROL_PUBLICADO: ${{ runner.temp }}/control-publicado.json
+          CONTROL_CANDIDATO: ${{ runner.temp }}/control-candidato.json
+          URL_CORRIDA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          args=(--candidato "$CONTROL_CANDIDATO" --corrida "$URL_CORRIDA")
+          if [ "$HAY_PUBLICADO" = "true" ]; then args+=(--publicado "$CONTROL_PUBLICADO"); fi
+          python3 -I -B codigo/tools/regla_pelea.py "${args[@]}"
+
+      - name: Escribir el archivo de pelea en el repo de datos
+        if: ${{ steps.pelea.outputs.hay_candidato == 'true' }}
+        env:
+          PARCHE: ${{ steps.parche.outputs.parche }}
+          CANDIDATA: ${{ runner.temp }}/pelea-candidata
+        run: python3 -I -B codigo/tools/publicar_pelea.py datos "$PARCHE" --escribir "$CANDIDATA"
+
+      - name: Commit del archivo de pelea en LOL-run-datos
+        working-directory: datos
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "sin cambios"
+            exit 0
+          fi
+          git config user.name "lol-run-rasgos"
+          git config user.email "lol-run-rasgos@users.noreply.github.com"
+          git add pelea-*.json indice-pelea.json
+          git commit -m "Pelea ${{ steps.parche.outputs.parche }}"
+          git push origin HEAD:main
