@@ -2,11 +2,11 @@
  "entradas": [
   {
    "archivo": "pelea-16.24.json",
-   "bytes": 858743,
-   "generador_sha256": "4257040ba9b12792434018330acd88a5576a2a986a23554dbfeb1487b713f63c",
+   "bytes": 862122,
+   "generador_sha256": "e53ff393befb0e22ced5ab00a13f6c8d40abde5728f042bc0b7924ffe1f29bb6",
    "parche": "16.24",
    "resumen_sha256": "94e1137c0be02ee122138bcf5f39b31627814dda8cc951bbfd2578ea9d47b470",
-   "sha256": "42505742e0ec3701b0c8f32844ab69d3a8dab01fd3e8c5fa97691f1843cb4d43",
+   "sha256": "a9d6bf996ce5dde96809a79f25283a1e8e82e056681d42f11447be9c349e886e",
    "version_ddragon": "16.24.1"
   },
   {
