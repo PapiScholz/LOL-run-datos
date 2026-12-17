@@ -1,5 +1,6 @@
 # Publica la tabla de rasgos del parche vigente en PapiScholz/LOL-run-datos (ADR 0005) y, en pasos
-# propios después de ese commit, el archivo de pelea del mismo parche (ADR 0007).
+# propios después de ese commit, la tabla de etiquetas de objetos (objetos-<parche>.json, con su
+# indice-objetos.json) y el archivo de pelea del mismo parche (ADR 0007).
 #
 # Corre una vez por día y a mano. Si nada cambió desde la última publicación de ese parche
 # (mismo champion-summary y mismo generador), publicar_rasgos.py sale sin bajar los kits y
@@ -91,6 +92,27 @@ jobs:
           git config user.email "lol-run-rasgos@users.noreply.github.com"
           git add -A
           git commit -m "Rasgos ${{ steps.parche.outputs.parche }}"
+          git push origin HEAD:main
+
+      # --- Objetos: etiquetas de la tienda del parche (spec 2026-12-16-build-en-partida, tarea 6) ---
+      # Mismo patrón que los rasgos: publicar_objetos.py escribe objetos-<parche>.json e indice-objetos.json
+      # y sale con `sin_cambios` si el contenido generado es el ya publicado. Va antes de la pelea para que
+      # un rojo del control de la pelea no deje sin publicar los objetos del día.
+      - name: Generar y escribir objetos e índice
+        run: python3 -I -B codigo/tools/publicar_objetos.py datos "${{ steps.parche.outputs.parche }}"
+
+      - name: Commit de objetos en LOL-run-datos
+        working-directory: datos
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "sin cambios"
+            exit 0
+          fi
+          git config user.name "lol-run-rasgos"
+          git config user.email "lol-run-rasgos@users.noreply.github.com"
+          git add objetos-*.json indice-objetos.json
+          git commit -m "Objetos ${{ steps.parche.outputs.parche }}"
           git push origin HEAD:main
 
       # --- Archivo de pelea: generar, medir el acierto, publicar (tarea 50, SPEC-control.md) ---
