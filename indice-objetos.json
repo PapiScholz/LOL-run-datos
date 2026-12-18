@@ -1,0 +1,13 @@
+{
+ "formato": 1,
+ "tablas": [
+  {
+   "archivo": "objetos-16.24.json",
+   "bytes": 18877,
+   "formato": 1,
+   "generador_sha256": "1273efb689dcf27cd869a36f7dda75197e9b07b2393c31970dd7716c1456627c",
+   "parche": "16.24",
+   "sha256": "e126d9cd1963816dbdc1737fbf343e05791d731e4b8ea3f983556b17cd3803e5"
+  }
+ ]
+}
