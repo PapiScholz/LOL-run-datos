@@ -12,12 +12,12 @@
   },
   {
    "archivo": "rasgos-16.24.json",
-   "bytes": 107736,
+   "bytes": 111363,
    "formato": 1,
-   "generador_sha256": "da92b535289861e11be76f71a0327bbfe5d24ff34a5cc32d4572cb2547f9a1e8",
+   "generador_sha256": "bf28eebfe68551cb66d0e51bd1e620c6251e2140128f5d8e7091b5bb001d2ecd",
    "parche": "16.24",
    "resumen_sha256": "37423f5453298b5735b9c566e0744c60c2ec3cc507ae56abeeee79937c857097",
-   "sha256": "4688a57fa9aeaeeda349e5712173acfb9f4acb082b8ea58663979f49539cc8c5"
+   "sha256": "21bc9bf1461fc8cf89c538cd72f0d03cb23d80b159ce6b1192adc24ffd63d96b"
   }
  ]
 }

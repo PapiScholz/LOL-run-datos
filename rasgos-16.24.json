@@ -41,7 +41,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "10": {
    "alias": "Kayle",
@@ -80,7 +81,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "101": {
    "alias": "Xerath",
@@ -119,7 +121,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "102": {
    "alias": "Shyvana",
@@ -174,7 +177,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "103": {
    "alias": "Ahri",
@@ -213,7 +217,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "104": {
    "alias": "Graves",
@@ -248,7 +253,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "105": {
    "alias": "Fizz",
@@ -290,7 +296,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "106": {
    "alias": "Volibear",
@@ -332,7 +339,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "107": {
    "alias": "Rengar",
@@ -380,7 +388,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "11": {
    "alias": "MasterYi",
@@ -418,7 +427,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "110": {
    "alias": "Varus",
@@ -462,7 +472,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "111": {
    "alias": "Nautilus",
@@ -497,7 +508,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "112": {
    "alias": "Viktor",
@@ -539,7 +551,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "113": {
    "alias": "Sejuani",
@@ -579,7 +592,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "114": {
    "alias": "Fiora",
@@ -628,7 +642,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "115": {
    "alias": "Ziggs",
@@ -663,7 +678,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "117": {
    "alias": "Lulu",
@@ -704,7 +720,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "119": {
    "alias": "Draven",
@@ -744,7 +761,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "12": {
    "alias": "Alistar",
@@ -779,7 +797,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "120": {
    "alias": "Hecarim",
@@ -819,7 +838,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "121": {
    "alias": "Khazix",
@@ -864,7 +884,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "122": {
    "alias": "Darius",
@@ -907,7 +928,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "126": {
    "alias": "Jayce",
@@ -947,7 +969,8 @@
      "scaleMR"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "127": {
    "alias": "Lissandra",
@@ -984,7 +1007,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "13": {
    "alias": "Ryze",
@@ -1030,7 +1054,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "131": {
    "alias": "Diana",
@@ -1069,7 +1094,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "133": {
    "alias": "Quinn",
@@ -1117,7 +1143,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "134": {
    "alias": "Syndra",
@@ -1169,7 +1196,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "136": {
    "alias": "AurelionSol",
@@ -1209,7 +1237,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "14": {
    "alias": "Sion",
@@ -1255,7 +1284,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "141": {
    "alias": "Kayn",
@@ -1303,7 +1333,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "142": {
    "alias": "Zoe",
@@ -1342,7 +1373,8 @@
     ],
     []
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "143": {
    "alias": "Zyra",
@@ -1383,7 +1415,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "145": {
    "alias": "Kaisa",
@@ -1425,7 +1458,8 @@
      "shield"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "147": {
    "alias": "Seraphine",
@@ -1464,7 +1498,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "15": {
    "alias": "Sivir",
@@ -1498,7 +1533,8 @@
      "speed"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "150": {
    "alias": "Gnar",
@@ -1541,7 +1577,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "154": {
    "alias": "Zac",
@@ -1586,7 +1623,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "157": {
    "alias": "Yasuo",
@@ -1623,7 +1661,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "16": {
    "alias": "Soraka",
@@ -1662,7 +1701,8 @@
      "healing"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "161": {
    "alias": "Velkoz",
@@ -1706,7 +1746,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "163": {
    "alias": "Taliyah",
@@ -1741,7 +1782,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "164": {
    "alias": "Camille",
@@ -1785,7 +1827,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "166": {
    "alias": "Akshan",
@@ -1822,7 +1865,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "17": {
    "alias": "Teemo",
@@ -1861,7 +1905,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "18": {
    "alias": "Tristana",
@@ -1900,7 +1945,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "19": {
    "alias": "Warwick",
@@ -1942,7 +1988,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": true
   },
   "2": {
    "alias": "Olaf",
@@ -1986,7 +2033,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "20": {
    "alias": "Nunu",
@@ -2030,7 +2078,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "200": {
    "alias": "Belveth",
@@ -2077,7 +2126,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "201": {
    "alias": "Braum",
@@ -2117,7 +2167,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "202": {
    "alias": "Jhin",
@@ -2157,7 +2208,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "203": {
    "alias": "Kindred",
@@ -2198,7 +2250,8 @@
      "healing"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "21": {
    "alias": "MissFortune",
@@ -2237,7 +2290,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "22": {
    "alias": "Ashe",
@@ -2275,7 +2329,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "221": {
    "alias": "Zeri",
@@ -2315,7 +2370,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "222": {
    "alias": "Jinx",
@@ -2352,7 +2408,8 @@
      "rules"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "223": {
    "alias": "TahmKench",
@@ -2404,7 +2461,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "23": {
    "alias": "Tryndamere",
@@ -2442,7 +2500,8 @@
      "keywordMajor"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "233": {
    "alias": "Briar",
@@ -2496,7 +2555,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "234": {
    "alias": "Viego",
@@ -2540,7 +2600,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "235": {
    "alias": "Senna",
@@ -2579,7 +2640,8 @@
      "shield"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "236": {
    "alias": "Lucian",
@@ -2619,7 +2681,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "238": {
    "alias": "Zed",
@@ -2662,7 +2725,8 @@
      "recast"
     ]
    ],
-   "recurso": "energia"
+   "recurso": "energia",
+   "suprime": false
   },
   "24": {
    "alias": "Jax",
@@ -2702,7 +2766,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "240": {
    "alias": "Kled",
@@ -2747,7 +2812,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "245": {
    "alias": "Ekko",
@@ -2787,7 +2853,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "246": {
    "alias": "Qiyana",
@@ -2833,7 +2900,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "25": {
    "alias": "Morgana",
@@ -2871,7 +2939,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "254": {
    "alias": "Vi",
@@ -2914,7 +2983,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "26": {
    "alias": "Zilean",
@@ -2946,7 +3016,8 @@
      "healing"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "266": {
    "alias": "Aatrox",
@@ -2989,7 +3060,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "267": {
    "alias": "Nami",
@@ -3028,7 +3100,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "268": {
    "alias": "Azir",
@@ -3067,7 +3140,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "27": {
    "alias": "Singed",
@@ -3108,7 +3182,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "28": {
    "alias": "Evelynn",
@@ -3149,7 +3224,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "29": {
    "alias": "Twitch",
@@ -3192,7 +3268,8 @@
      "scaleAD"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "3": {
    "alias": "Galio",
@@ -3235,7 +3312,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "30": {
    "alias": "Karthus",
@@ -3271,7 +3349,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "31": {
    "alias": "Chogath",
@@ -3306,7 +3385,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "32": {
    "alias": "Amumu",
@@ -3346,7 +3426,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "33": {
    "alias": "Rammus",
@@ -3390,7 +3471,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "34": {
    "alias": "Anivia",
@@ -3428,7 +3510,8 @@
      "toggle"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "35": {
    "alias": "Shaco",
@@ -3471,7 +3554,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "350": {
    "alias": "Yuumi",
@@ -3528,7 +3612,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "36": {
    "alias": "DrMundo",
@@ -3572,7 +3657,8 @@
      "speed"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "360": {
    "alias": "Samira",
@@ -3611,7 +3697,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "37": {
    "alias": "Sona",
@@ -3656,7 +3743,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "38": {
    "alias": "Kassadin",
@@ -3698,7 +3786,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "39": {
    "alias": "Irelia",
@@ -3741,7 +3830,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "4": {
    "alias": "TwistedFate",
@@ -3781,7 +3871,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "40": {
    "alias": "Janna",
@@ -3824,7 +3915,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "41": {
    "alias": "Gangplank",
@@ -3862,7 +3954,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "412": {
    "alias": "Thresh",
@@ -3903,7 +3996,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "42": {
    "alias": "Corki",
@@ -3940,7 +4034,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "420": {
    "alias": "Illaoi",
@@ -3981,7 +4076,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "421": {
    "alias": "RekSai",
@@ -4018,7 +4114,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "427": {
    "alias": "Ivern",
@@ -4065,7 +4162,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "429": {
    "alias": "Kalista",
@@ -4108,7 +4206,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "43": {
    "alias": "Karma",
@@ -4149,7 +4248,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "432": {
    "alias": "Bard",
@@ -4182,7 +4282,8 @@
     [],
     []
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "44": {
    "alias": "Taric",
@@ -4219,7 +4320,8 @@
     ],
     []
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "45": {
    "alias": "Veigar",
@@ -4254,7 +4356,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "48": {
    "alias": "Trundle",
@@ -4289,7 +4392,8 @@
      "scaleMR"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "497": {
    "alias": "Rakan",
@@ -4327,7 +4431,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "498": {
    "alias": "Xayah",
@@ -4365,7 +4470,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "5": {
    "alias": "XinZhao",
@@ -4412,7 +4518,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "50": {
    "alias": "Swain",
@@ -4454,7 +4561,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "51": {
    "alias": "Caitlyn",
@@ -4495,7 +4603,8 @@
      "rules"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "516": {
    "alias": "Ornn",
@@ -4538,7 +4647,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "517": {
    "alias": "Sylas",
@@ -4574,7 +4684,8 @@
      "br"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "518": {
    "alias": "Neeko",
@@ -4617,7 +4728,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "523": {
    "alias": "Aphelios",
@@ -4646,7 +4758,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "526": {
    "alias": "Rell",
@@ -4692,7 +4805,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "53": {
    "alias": "Blitzcrank",
@@ -4732,7 +4846,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "54": {
    "alias": "Malphite",
@@ -4772,7 +4887,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "55": {
    "alias": "Katarina",
@@ -4812,7 +4928,8 @@
      "physicalDamage"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "555": {
    "alias": "Pyke",
@@ -4853,7 +4970,8 @@
      "scaleAD"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "56": {
    "alias": "Nocturne",
@@ -4897,7 +5015,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "57": {
    "alias": "Maokai",
@@ -4935,7 +5054,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "58": {
    "alias": "Renekton",
@@ -4979,7 +5099,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "59": {
    "alias": "JarvanIV",
@@ -5021,7 +5142,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "6": {
    "alias": "Urgot",
@@ -5064,7 +5186,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": true
   },
   "60": {
    "alias": "Elise",
@@ -5100,7 +5223,8 @@
      "keywordMajor"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "61": {
    "alias": "Orianna",
@@ -5146,7 +5270,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "62": {
    "alias": "MonkeyKing",
@@ -5189,7 +5314,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "63": {
    "alias": "Brand",
@@ -5230,7 +5356,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "64": {
    "alias": "LeeSin",
@@ -5271,7 +5398,8 @@
      "status"
     ]
    ],
-   "recurso": "energia"
+   "recurso": "energia",
+   "suprime": false
   },
   "67": {
    "alias": "Vayne",
@@ -5310,7 +5438,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "68": {
    "alias": "Rumble",
@@ -5354,7 +5483,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "69": {
    "alias": "Cassiopeia",
@@ -5394,7 +5524,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "7": {
    "alias": "Leblanc",
@@ -5435,7 +5566,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "711": {
    "alias": "Vex",
@@ -5476,7 +5608,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "72": {
    "alias": "Skarner",
@@ -5520,7 +5653,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": true
   },
   "74": {
    "alias": "Heimerdinger",
@@ -5562,7 +5696,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "75": {
    "alias": "Nasus",
@@ -5600,7 +5735,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "76": {
    "alias": "Nidalee",
@@ -5640,7 +5776,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "77": {
    "alias": "Udyr",
@@ -5689,7 +5826,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "777": {
    "alias": "Yone",
@@ -5729,7 +5867,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "78": {
    "alias": "Poppy",
@@ -5774,7 +5913,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "79": {
    "alias": "Gragas",
@@ -5811,7 +5951,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "799": {
    "alias": "Ambessa",
@@ -5854,7 +5995,8 @@
      "status"
     ]
    ],
-   "recurso": "energia"
+   "recurso": "energia",
+   "suprime": true
   },
   "8": {
    "alias": "Vladimir",
@@ -5898,7 +6040,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "80": {
    "alias": "Pantheon",
@@ -5942,7 +6085,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "800": {
    "alias": "Mel",
@@ -5986,7 +6130,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "804": {
    "alias": "Yunara",
@@ -6029,7 +6174,8 @@
      "keywordMajor"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "805": {
    "alias": "Locke",
@@ -6073,7 +6219,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "81": {
    "alias": "Ezreal",
@@ -6106,7 +6253,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "82": {
    "alias": "Mordekaiser",
@@ -6146,7 +6294,8 @@
      "br"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "83": {
    "alias": "Yorick",
@@ -6191,7 +6340,8 @@
      "recast"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "84": {
    "alias": "Akali",
@@ -6228,7 +6378,8 @@
      "recast"
     ]
    ],
-   "recurso": "energia"
+   "recurso": "energia",
+   "suprime": false
   },
   "85": {
    "alias": "Kennen",
@@ -6270,7 +6421,8 @@
      "scaleMR"
     ]
    ],
-   "recurso": "energia"
+   "recurso": "energia",
+   "suprime": false
   },
   "86": {
    "alias": "Garen",
@@ -6314,7 +6466,8 @@
      "trueDamage"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "875": {
    "alias": "Sett",
@@ -6355,7 +6508,8 @@
      "status"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": true
   },
   "876": {
    "alias": "Lillia",
@@ -6395,7 +6549,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "887": {
    "alias": "Gwen",
@@ -6443,7 +6598,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "888": {
    "alias": "Renata",
@@ -6485,7 +6641,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "89": {
    "alias": "Leona",
@@ -6522,7 +6679,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "893": {
    "alias": "Aurora",
@@ -6564,7 +6722,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "895": {
    "alias": "Nilah",
@@ -6607,7 +6766,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "897": {
    "alias": "KSante",
@@ -6657,7 +6817,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "9": {
    "alias": "FiddleSticks",
@@ -6696,7 +6857,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "90": {
    "alias": "Malzahar",
@@ -6736,7 +6898,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": true
   },
   "901": {
    "alias": "Smolder",
@@ -6784,7 +6947,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "902": {
    "alias": "Milio",
@@ -6824,7 +6988,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "904": {
    "alias": "Zaahen",
@@ -6867,7 +7032,8 @@
      "spellPassive"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "91": {
    "alias": "Talon",
@@ -6903,7 +7069,8 @@
      "spellName"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "910": {
    "alias": "Hwei",
@@ -6949,7 +7116,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "92": {
    "alias": "Riven",
@@ -6986,7 +7154,8 @@
      "recast"
     ]
    ],
-   "recurso": "otro"
+   "recurso": "otro",
+   "suprime": false
   },
   "950": {
    "alias": "Naafiri",
@@ -7031,7 +7200,8 @@
      "status"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "96": {
    "alias": "KogMaw",
@@ -7073,7 +7243,8 @@
      "scaleMana"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   },
   "98": {
    "alias": "Shen",
@@ -7116,7 +7287,8 @@
      "shield"
     ]
    ],
-   "recurso": "energia"
+   "recurso": "energia",
+   "suprime": false
   },
   "99": {
    "alias": "Lux",
@@ -7150,7 +7322,8 @@
      "magicDamage"
     ]
    ],
-   "recurso": "mana"
+   "recurso": "mana",
+   "suprime": false
   }
  },
  "formato": 1,
