@@ -1,6 +1,13 @@
 {
  "corridas": [
   {
+   "inicio": "2026-12-21T11:11:47Z",
+   "motivo": "tope de pedidos: 1041 en 7 días (tope 700: 694 ya hechos y hasta 347 de esta corrida)",
+   "pedidos": 0,
+   "programada": true,
+   "resultado": "fallida"
+  },
+  {
    "inicio": "2026-12-14T22:02:36Z",
    "motivo": "173 campeones con ítems, 0 faltan, 0 sin posición",
    "pedidos": 347,
