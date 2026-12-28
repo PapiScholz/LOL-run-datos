@@ -1,6 +1,13 @@
 {
  "corridas": [
   {
+   "inicio": "2026-12-28T12:25:55Z",
+   "motivo": "173 campeones con ítems, 0 faltan, 0 sin posición",
+   "pedidos": 347,
+   "programada": true,
+   "resultado": "publicada"
+  },
+  {
    "inicio": "2026-12-21T11:11:47Z",
    "motivo": "tope de pedidos: 1041 en 7 días (tope 700: 694 ya hechos y hasta 347 de esta corrida)",
    "pedidos": 0,
@@ -37,6 +44,12 @@
   }
  ],
  "entradas": [
+  {
+   "archivo": "tipicos-2026-12-28.json",
+   "bytes": 14947,
+   "fecha": "2026-12-28",
+   "sha256": "20bfd24393647f1c712e0d78467930f0e87a432f30445f156f9d5e291c9224db"
+  },
   {
    "archivo": "tipicos-2026-12-14.json",
    "bytes": 14951,
