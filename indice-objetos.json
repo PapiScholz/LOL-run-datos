@@ -3,11 +3,11 @@
  "tablas": [
   {
    "archivo": "objetos-16.24.json",
-   "bytes": 23946,
+   "bytes": 75249,
    "formato": 1,
-   "generador_sha256": "bf113fcfad6c213417dc074de9b69181f3649f3c356144f9a3886016b635292d",
+   "generador_sha256": "2946ad7d3134ff2c96a80e9fef6f28c756fdfbba86571758cb6b42f6e4847787",
    "parche": "16.24",
-   "sha256": "39c2825afb63cc57bdaa19c15f427d6513aa142e4cb90210a95ab3930700c9a4"
+   "sha256": "2ba0dbcf7d14346f2d35ac130fd34705799d3784721c61ebec75f53d3cee701f"
   }
  ]
 }
